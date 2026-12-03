@@ -49,6 +49,11 @@
     "model": "jev",
     "noul": 0.71
   },
+  "github:0xCavaliers/Jev_Workflow": {
+    "judgedAt": "2026-12-03",
+    "model": "jev",
+    "noul": 0.79
+  },
   "github:0xNatoshi/jev-codex-router": {
     "judgedAt": "2026-09-20",
     "model": "jev",
@@ -2009,6 +2014,11 @@
     "model": "jev",
     "noul": 0.91
   },
+  "github:BrendanH18/OpenStreetDrive": {
+    "judgedAt": "2026-12-03",
+    "model": "jev",
+    "noul": 0.53
+  },
   "github:BrendanH18/jev-lab": {
     "judgedAt": "2026-09-20",
     "model": "jev",
@@ -2668,6 +2678,11 @@
     "judgedAt": "2026-10-16",
     "model": "jev",
     "noul": 0.07
+  },
+  "github:CopperConsulting/and-emu": {
+    "judgedAt": "2026-12-03",
+    "model": "jev",
+    "noul": 0.05
   },
   "github:Correa-Gui/jev-benchmark-demo": {
     "judgedAt": "2026-09-23",
@@ -7234,6 +7249,11 @@
     "model": "jev",
     "noul": 0.25
   },
+  "github:OptikToolsGit/SLOPGAP": {
+    "judgedAt": "2026-12-03",
+    "model": "jev",
+    "noul": 0.1
+  },
   "github:Optimizer077/jev-learning-course": {
     "judgedAt": "2026-10-02",
     "model": "jev",
@@ -7443,6 +7463,11 @@
     "judgedAt": "2026-11-09",
     "model": "jev",
     "noul": 0.71
+  },
+  "github:ParsaBordbar/jev_calorie_checker": {
+    "judgedAt": "2026-12-03",
+    "model": "jev",
+    "noul": 0.9
   },
   "github:Parth1811/JevFlow": {
     "judgedAt": "2026-10-17",
@@ -10624,6 +10649,11 @@
     "model": "jev",
     "noul": 0.77
   },
+  "github:ZKeepCurious/jev-system-one-survey": {
+    "judgedAt": "2026-12-03",
+    "model": "jev",
+    "noul": 0.1
+  },
   "github:ZTRRTUO/Jev-PhoneControl": {
     "judgedAt": "2026-09-27",
     "model": "jev",
@@ -12809,6 +12839,21 @@
     "model": "jev",
     "noul": 0.59
   },
+  "github:arjunatharvagupta-sys/jevocado": {
+    "judgedAt": "2026-12-03",
+    "model": "jev",
+    "noul": 0.9
+  },
+  "github:arjunatharvagupta-sys/jevvy": {
+    "judgedAt": "2026-12-03",
+    "model": "jev",
+    "noul": 0.91
+  },
+  "github:arjunatharvagupta-sys/what-would-jev-wear": {
+    "judgedAt": "2026-12-03",
+    "model": "jev",
+    "noul": 0.84
+  },
   "github:arjunpatel7/shikhu": {
     "judgedAt": "2026-11-06",
     "model": "jev",
@@ -12896,6 +12941,11 @@
   },
   "github:arthurkatcher/jev-click-bench": {
     "judgedAt": "2026-10-23",
+    "model": "jev",
+    "noul": 0.93
+  },
+  "github:arthurkatcher/jev-realm-of-iron": {
+    "judgedAt": "2026-12-03",
     "model": "jev",
     "noul": 0.93
   },
@@ -13273,6 +13323,11 @@
     "judgedAt": "2026-10-18",
     "model": "jev",
     "noul": 0.52
+  },
+  "github:ayakase/jevTest": {
+    "judgedAt": "2026-12-03",
+    "model": "jev",
+    "noul": 0.91
   },
   "github:ayali/node-red-contrib-jev": {
     "judgedAt": "2026-09-22",
@@ -25459,6 +25514,11 @@
     "model": "jev",
     "noul": 0.85
   },
+  "github:lucasfrag/jev-fact-checking": {
+    "judgedAt": "2026-12-03",
+    "model": "jev",
+    "noul": 0.69
+  },
   "github:lucaslenglet/JevPlayground": {
     "judgedAt": "2026-09-21",
     "model": "jev",
@@ -29214,6 +29274,11 @@
     "model": "jev",
     "noul": 0.86
   },
+  "github:pierangelo04/voice-access": {
+    "judgedAt": "2026-12-03",
+    "model": "jev",
+    "noul": 0.74
+  },
   "github:pierclgr/ima": {
     "judgedAt": "2026-10-08",
     "model": "jev",
@@ -29834,6 +29899,11 @@
     "model": "jev",
     "noul": 0.93
   },
+  "github:quanghona/redec": {
+    "judgedAt": "2026-12-03",
+    "model": "jev",
+    "noul": 0.37
+  },
   "github:quangliz/dan": {
     "judgedAt": "2026-09-23",
     "model": "jev",
@@ -30003,6 +30073,11 @@
     "judgedAt": "2026-09-21",
     "model": "jev",
     "noul": 0.95
+  },
+  "github:rajdeepratan/veilgate": {
+    "judgedAt": "2026-12-03",
+    "model": "jev",
+    "noul": 0.88
   },
   "github:rajdhakad9826/jev-router": {
     "judgedAt": "2026-09-20",
@@ -32154,6 +32229,11 @@
     "model": "jev",
     "noul": 0.74
   },
+  "github:shubham10divakar/CyberJev": {
+    "judgedAt": "2026-12-03",
+    "model": "jev",
+    "noul": 0.59
+  },
   "github:shubham10divakar/nano-jev": {
     "judgedAt": "2026-09-25",
     "model": "jev",
@@ -33249,6 +33329,11 @@
     "model": "jev",
     "noul": 0.91
   },
+  "github:surajmhaske02/jev-as-judge": {
+    "judgedAt": "2026-12-03",
+    "model": "jev",
+    "noul": 0.82
+  },
   "github:surajvs2710-stack/god-llm-decisions": {
     "judgedAt": "2026-09-24",
     "model": "jev",
@@ -34298,6 +34383,11 @@
     "judgedAt": "2026-10-07",
     "model": "jev",
     "noul": 0.87
+  },
+  "github:tronmanx/claude-jev-funnel": {
+    "judgedAt": "2026-12-03",
+    "model": "jev",
+    "noul": 0.88
   },
   "github:truehannan/movo": {
     "judgedAt": "2026-09-29",
