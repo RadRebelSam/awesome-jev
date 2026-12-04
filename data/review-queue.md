@@ -3,7 +3,7 @@
 Candidates that scored above the noise floor but below the auto-include threshold.
 Settle one by adding its id to `approve` or `reject` in `data/manual.json`.
 
-Generated 2026-12-03 - 843 waiting, showing the top 200.
+Generated 2026-12-04 - 846 waiting, showing the top 200.
 
 - **[Atulmishra22/jev-lite](https://github.com/Atulmishra22/jev-lite)** - score 17.8 · 0 stars
   - Production-grade System One decision engine inspired by TypeSafe AI. Evaluates state and typed questions in a single forward pass with zero generation latency.
@@ -92,6 +92,9 @@ Generated 2026-12-03 - 843 waiting, showing the top 200.
 - **[dopeCape/typesafe-ai-test](https://github.com/dopeCape/typesafe-ai-test)** - score 15.9 · 0 stars
   - Stress test of TypeSafe AI's jev-1.13 System One model: limits, vagueness, calibration, adversarial, new patterns, LLM bake-off
   - `github:dopeCape/typesafe-ai-test` · typesafe-name:+6.8, system-one:+5, jev-token:+4.1
+- **[hyfine/decision-prism](https://github.com/hyfine/decision-prism)** - score 15.8 · 0 stars
+  - One state in. Calibrated typed probabilities out. Zero generated text. A bilingual, evidence-grounded observatory of frontier Decision Models (System One models), architectures, RLCD/CORA training, Decision Index 0.4.1, and 2026–2027 trends.
+  - `github:hyfine/decision-prism` · typesafe-domain(readme):+2.1, typesafe-name(readme):+1.8, system-one:+8.5, jev-token(readme):+1.4, non-autoregressive:+2
 - **[arturoaguileraa/skill-guard](https://github.com/arturoaguileraa/skill-guard)** - score 15.7 · 0 stars
   - Calibrated malware-risk triage for Claude Code skills and MCP servers, powered by a System One model.
   - `github:arturoaguileraa/skill-guard` · typesafe-domain(readme):+2.1, system-one:+8.5, jev-token:+4.1, calibrated(readme):+1
@@ -356,7 +359,7 @@ Generated 2026-12-03 - 843 waiting, showing the top 200.
 - **[rinti/wagtail-jev](https://github.com/rinti/wagtail-jev)** - score 13 · 1 stars
   - Use jev to classify tags for pages
   - `github:rinti/wagtail-jev` · typesafe-domain(readme):+2.1, jev-product(readme):+2.8, jev-token:+8.1
-- **[2nd1st/Jevsus](https://github.com/2nd1st/Jevsus)** - score 12.9 · 0 stars
+- **[2nd1st/Jevsus](https://github.com/2nd1st/Jevsus)** - score 12.9 · 1 stars
   - What Jev answers when the only options are true and false. 3,539 statements put to TypeSafe's System One model, one subject swapped at a time — open dataset, runner and every raw response.
   - `github:2nd1st/Jevsus` · system-one:+6.8, jev-token:+6.1
 - **[florianbuetow/strands-system-one](https://github.com/florianbuetow/strands-system-one)** - score 12.9 · 0 stars
@@ -479,6 +482,9 @@ Generated 2026-12-03 - 843 waiting, showing the top 200.
 - **[mhoenes/sortroom](https://github.com/mhoenes/sortroom)** - score 12.1 · 2 stars
   - Self-hosted IMAP mail sorter: a classification model (any TypeSafe API service, e.g. Jev) files new mail into your folders, stars what needs action and tracks expiring offers. Docker image with a web admin UI.
   - `github:mhoenes/sortroom` · typesafe-domain(readme):+2.1, jev-product:+4, jev-token:+6
+- **[nexxeln/jgrep](https://github.com/nexxeln/jgrep)** - score 12.1 · 2 stars
+  - semantic search for code with jev
+  - `github:nexxeln/jgrep` · typesafe-domain(readme):+4.2, system-one(readme):+1.8, jev-token:+4.1, calibrated(readme):+1, typed-decision(readme):+1
 - **[sungatetop/Jev-robot](https://github.com/sungatetop/Jev-robot)** - score 12.1 · 1 stars
   - System One\Two Driven Robot demo
   - `github:sungatetop/Jev-robot` · jev-product:+4, jev-token:+8.1
@@ -599,9 +605,3 @@ Generated 2026-12-03 - 843 waiting, showing the top 200.
 - **[samuelyossef/jev-openfast](https://github.com/samuelyossef/jev-openfast)** - score 11.2 · 1 stars
   - JEV OpenFast Browser — chat browser agent with live preview and manual control
   - `github:samuelyossef/jev-openfast` · typesafe-domain(readme):+2.1, jev-token:+8.1, typed-decision(readme):+1
-- **[wdlctc/jev-recommend](https://github.com/wdlctc/jev-recommend)** - score 11.2 · 2 stars
-  - Jev-style typed decision models as recommenders: pointwise vs isolated-mask vs listwise LLM scoring on MovieLens, with calibration, latency and cold-item transfer results
-  - `github:wdlctc/jev-recommend` · jev-token:+6.1, calibrated(readme):+1, typed-decision:+4.1
-- **[anthony-maio/hn-oracle](https://github.com/anthony-maio/hn-oracle)** - score 11.1 · 0 stars
-  - Can a typed decision model find every prediction ever made on Hacker News, with calibrated probabilities, for under $3,000? A pre-registered pilot with Jev.
-  - `github:anthony-maio/hn-oracle` · jev-token:+4, calibrated:+4.1, typed-decision:+3
