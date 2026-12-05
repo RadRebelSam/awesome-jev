@@ -2299,6 +2299,11 @@
     "model": "jev",
     "noul": 0.88
   },
+  "github:Cernanto/cernanto": {
+    "judgedAt": "2026-12-05",
+    "model": "jev",
+    "noul": 0.08
+  },
   "github:Ch1nZ/sts2-ai-coach": {
     "judgedAt": "2026-11-04",
     "model": "jev",
@@ -3269,6 +3274,11 @@
     "model": "jev",
     "noul": 0.84
   },
+  "github:EilinLux/system-one-talks-with-gemini-jev-lab": {
+    "judgedAt": "2026-12-05",
+    "model": "jev",
+    "noul": 0.4
+  },
   "github:EkagraAgarwal/Steve": {
     "judgedAt": "2026-11-01",
     "model": "jev",
@@ -3323,6 +3333,11 @@
     "judgedAt": "2026-10-13",
     "model": "jev",
     "noul": 0.95
+  },
+  "github:ElyasEbrahim/pgdocket": {
+    "judgedAt": "2026-12-05",
+    "model": "jev",
+    "noul": 0.89
   },
   "github:Embodied-AI-System/Qwen3.5-OneForward": {
     "judgedAt": "2026-09-21",
@@ -8168,6 +8183,11 @@
     "judgedAt": "2026-09-21",
     "model": "jev",
     "noul": 0.91
+  },
+  "github:RicardoZ-kisara/cyber-jev": {
+    "judgedAt": "2026-12-05",
+    "model": "jev",
+    "noul": 0.11
   },
   "github:RichardoMrMu/jev-mini": {
     "judgedAt": "2026-09-20",
@@ -22664,6 +22684,11 @@
     "model": "jev",
     "noul": 0.89
   },
+  "github:jev-merge-queue-lab/jev-dev-harness": {
+    "judgedAt": "2026-12-05",
+    "model": "jev",
+    "noul": 0.76
+  },
   "github:jev-sec/jev-ids": {
     "judgedAt": "2026-09-29",
     "model": "jev",
@@ -32619,6 +32644,11 @@
     "model": "jev",
     "noul": 0.5
   },
+  "github:smg1024/jev-router": {
+    "judgedAt": "2026-12-05",
+    "model": "jev",
+    "noul": 0.93
+  },
   "github:smha1012/jev-torch": {
     "judgedAt": "2026-10-14",
     "model": "jev",
@@ -36818,6 +36848,11 @@
     "judgedAt": "2026-10-16",
     "model": "jev",
     "noul": 0.78
+  },
+  "github:zachshallbetter/claude-jev": {
+    "judgedAt": "2026-12-05",
+    "model": "jev",
+    "noul": 0.88
   },
   "github:zadescoxp/Jev-Trades": {
     "judgedAt": "2026-09-20",
