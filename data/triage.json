@@ -329,6 +329,11 @@
     "model": "jev",
     "noul": 0.89
   },
+  "github:49Agents/browser-use-permission-layer": {
+    "judgedAt": "2026-12-07",
+    "model": "jev",
+    "noul": 0.08
+  },
   "github:4anti/jev-broadcast-lab": {
     "judgedAt": "2026-10-11",
     "model": "jev",
@@ -473,6 +478,11 @@
     "judgedAt": "2026-11-23",
     "model": "jev",
     "noul": 0.39
+  },
+  "github:ACs-del/awesome-system-one-models": {
+    "judgedAt": "2026-12-07",
+    "model": "jev",
+    "noul": 0.05
   },
   "github:AGoldBull/trenchscore": {
     "judgedAt": "2026-09-23",
@@ -1303,6 +1313,11 @@
     "judgedAt": "2026-11-13",
     "model": "jev",
     "noul": 0.76
+  },
+  "github:AnkitNayak-dev/QJev-1.5B": {
+    "judgedAt": "2026-12-07",
+    "model": "jev",
+    "noul": 0.61
   },
   "github:AnotiaWang/awesome-decision-models": {
     "judgedAt": "2026-10-05",
@@ -3438,6 +3453,11 @@
     "judgedAt": "2026-09-21",
     "model": "jev",
     "noul": 0.87
+  },
+  "github:ErrDivine/MarvisSys": {
+    "judgedAt": "2026-12-07",
+    "model": "jev",
+    "noul": 0.04
   },
   "github:EstebanCasadei/jev-local-poc": {
     "judgedAt": "2026-10-03",
@@ -7184,6 +7204,11 @@
     "model": "jev",
     "noul": 0.14
   },
+  "github:OmniAI-Lab-CUHKSZ/REAL_JEV": {
+    "judgedAt": "2026-12-07",
+    "model": "jev",
+    "noul": 0.26
+  },
   "github:OmniAI-Lab-CUHKSZ/jev-harness-rsi": {
     "judgedAt": "2026-11-24",
     "model": "jev",
@@ -8578,6 +8603,16 @@
     "judgedAt": "2026-10-11",
     "model": "jev",
     "noul": 0.45
+  },
+  "github:SajjadPSavoji/awesome-system-1-decision-models": {
+    "judgedAt": "2026-12-07",
+    "model": "jev",
+    "noul": 0.05
+  },
+  "github:SajjadPSavoji/awesome-system-one-models": {
+    "judgedAt": "2026-12-07",
+    "model": "jev",
+    "noul": 0.05
   },
   "github:Salv4d/jev-cli": {
     "judgedAt": "2026-09-29",
@@ -10334,6 +10369,11 @@
     "model": "jev",
     "noul": 0.56
   },
+  "github:WinterArc21/Autoprompt": {
+    "judgedAt": "2026-12-07",
+    "model": "jev",
+    "noul": 0.9
+  },
   "github:WiredMind2/jev": {
     "judgedAt": "2026-11-01",
     "model": "jev",
@@ -10663,6 +10703,11 @@
     "judgedAt": "2026-09-20",
     "model": "jev",
     "noul": 0.93
+  },
+  "github:ZHYXNJD/Decision-Model-for-Trans": {
+    "judgedAt": "2026-12-07",
+    "model": "jev",
+    "noul": 0.71
   },
   "github:ZHYsfl/learn-jev": {
     "judgedAt": "2026-09-20",
@@ -11228,6 +11273,11 @@
     "judgedAt": "2026-09-22",
     "model": "jev",
     "noul": 0.8
+  },
+  "github:acoyfellow/jev-code-mode": {
+    "judgedAt": "2026-12-07",
+    "model": "jev",
+    "noul": 0.86
   },
   "github:acoyfellow/predict": {
     "judgedAt": "2026-09-21",
@@ -15109,6 +15159,11 @@
     "model": "jev",
     "noul": 0.79
   },
+  "github:cipherTing/TEA": {
+    "judgedAt": "2026-12-07",
+    "model": "jev",
+    "noul": 0.08
+  },
   "github:cipherTing/sael": {
     "judgedAt": "2026-10-01",
     "model": "jev",
@@ -16568,6 +16623,11 @@
     "judgedAt": "2026-10-24",
     "model": "jev",
     "noul": 0.77
+  },
+  "github:dengzhe-hou/CogJev": {
+    "judgedAt": "2026-12-07",
+    "model": "jev",
+    "noul": 0.64
   },
   "github:dengzhe-hou/S1CogBench": {
     "judgedAt": "2026-11-17",
@@ -18043,6 +18103,11 @@
     "judgedAt": "2026-09-27",
     "model": "jev",
     "noul": 0.75
+  },
+  "github:eyaltoledano/tokencrunch": {
+    "judgedAt": "2026-12-07",
+    "model": "jev",
+    "noul": 0.71
   },
   "github:eyenpi/actionreflex": {
     "judgedAt": "2026-10-11",
@@ -22114,6 +22179,11 @@
     "model": "jev",
     "noul": 0.83
   },
+  "github:iwellike/odev7-yenilik-algoritmasi": {
+    "judgedAt": "2026-12-07",
+    "model": "jev",
+    "noul": 0.38
+  },
   "github:izam-mohammed/decisionsmith": {
     "judgedAt": "2026-09-25",
     "model": "jev",
@@ -25554,6 +25624,11 @@
     "model": "jev",
     "noul": 0.78
   },
+  "github:lowattnspan/mildly-sure-jev": {
+    "judgedAt": "2026-12-07",
+    "model": "jev",
+    "noul": 0.9
+  },
   "github:lpliu-art/kestrel": {
     "judgedAt": "2026-10-26",
     "model": "jev",
@@ -26878,6 +26953,11 @@
     "judgedAt": "2026-09-20",
     "model": "jev",
     "noul": 0.92
+  },
+  "github:minorcell/jev-2048": {
+    "judgedAt": "2026-12-07",
+    "model": "jev",
+    "noul": 0.91
   },
   "github:minorun365/jev-cloud-quiz": {
     "judgedAt": "2026-09-20",
@@ -31469,6 +31549,11 @@
     "model": "jev",
     "noul": 0.86
   },
+  "github:salismt/hermes-system-one": {
+    "judgedAt": "2026-12-07",
+    "model": "jev",
+    "noul": 0.9
+  },
   "github:sallout/laya-coreml-vs-jev-benchmark": {
     "judgedAt": "2026-09-29",
     "model": "jev",
@@ -31493,6 +31578,11 @@
     "judgedAt": "2026-09-22",
     "model": "jev",
     "noul": 0.08
+  },
+  "github:samanx10/jevrail": {
+    "judgedAt": "2026-12-07",
+    "model": "jev",
+    "noul": 0.89
   },
   "github:samat2003/mini-Jev": {
     "judgedAt": "2026-09-21",
@@ -34093,6 +34183,11 @@
     "judgedAt": "2026-11-04",
     "model": "jev",
     "noul": 0.95
+  },
+  "github:theroich/opencode-jev-pruner": {
+    "judgedAt": "2026-12-07",
+    "model": "jev",
+    "noul": 0.93
   },
   "github:theruansilva/mcdonalds-jev-guardrail": {
     "judgedAt": "2026-10-01",
@@ -36794,6 +36889,11 @@
     "model": "jev",
     "noul": 0.89
   },
+  "github:ysu7120-lab/Jev-Agent-auto-ocastration": {
+    "judgedAt": "2026-12-07",
+    "model": "jev",
+    "noul": 0.86
+  },
   "github:ytnobody/chariot": {
     "judgedAt": "2026-10-27",
     "model": "jev",
@@ -37378,6 +37478,11 @@
     "judgedAt": "2026-10-15",
     "model": "jev",
     "noul": 0.79
+  },
+  "github:zzeyneptuncer/yzm379-yenilik-algoritmasi": {
+    "judgedAt": "2026-12-07",
+    "model": "jev",
+    "noul": 0.54
   },
   "github:zzlgreat/jevm": {
     "judgedAt": "2026-09-24",
