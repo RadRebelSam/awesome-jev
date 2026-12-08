@@ -3,7 +3,7 @@
 Candidates that scored above the noise floor but below the auto-include threshold.
 Settle one by adding its id to `approve` or `reject` in `data/manual.json`.
 
-Generated 2026-12-07 - 845 waiting, showing the top 200.
+Generated 2026-12-08 - 845 waiting, showing the top 200.
 
 - **[Atulmishra22/jev-lite](https://github.com/Atulmishra22/jev-lite)** - score 17.8 · 0 stars
   - Production-grade System One decision engine inspired by TypeSafe AI. Evaluates state and typed questions in a single forward pass with zero generation latency.
@@ -542,7 +542,7 @@ Generated 2026-12-07 - 845 waiting, showing the top 200.
 - **[SylphAI-Inc/jev-slop-detector](https://github.com/SylphAI-Inc/jev-slop-detector)** - score 11.7 · 2 stars
   - Chrome extension + local relay that labels X posts with a Jev (TypeSafe) hype-over-substance probability
   - `github:SylphAI-Inc/jev-slop-detector` · typesafe-domain(readme):+4.2, jev-product(readme):+1.4, jev-token:+6.1
-- **[systemonedev/systemone-builder](https://github.com/systemonedev/systemone-builder)** - score 11.7 · 1 stars
+- **[systemonedev/systemone-builder](https://github.com/systemonedev/systemone-builder)** - score 11.7 · 2 stars
   - Train, benchmark and serve your own System One decision model: typed questions in, calibrated probabilities out. Runs locally, Apache-2.0.
   - `github:systemonedev/systemone-builder` · system-one(readme):+3.5, calibrated:+4.1, typed-decision:+4.1
 - **[William-Hill/jev-workshop](https://github.com/William-Hill/jev-workshop)** - score 11.7 · 0 stars

@@ -3254,6 +3254,11 @@
     "model": "jev",
     "noul": 0.81
   },
+  "github:DysektAI/pi-jev": {
+    "judgedAt": "2026-12-08",
+    "model": "jev",
+    "noul": 0.89
+  },
   "github:E-FL/typesafe-as-a-judge": {
     "judgedAt": "2026-09-22",
     "model": "jev",
@@ -8213,6 +8218,11 @@
     "judgedAt": "2026-09-21",
     "model": "jev",
     "noul": 0.91
+  },
+  "github:Rhys-Lindmark/dspy-vs-jev": {
+    "judgedAt": "2026-12-08",
+    "model": "jev",
+    "noul": 0.36
   },
   "github:RicardoZ-kisara/cyber-jev": {
     "judgedAt": "2026-12-05",
@@ -16174,6 +16184,11 @@
     "model": "jev",
     "noul": 0.87
   },
+  "github:dante4rt/x-auto-tweet": {
+    "judgedAt": "2026-12-08",
+    "model": "jev",
+    "noul": 0.67
+  },
   "github:danvega/hello-jev-java": {
     "judgedAt": "2026-09-20",
     "model": "jev",
@@ -16643,6 +16658,11 @@
     "judgedAt": "2026-09-22",
     "model": "jev",
     "noul": 0.42
+  },
+  "github:dennisonbertram/jev-browser": {
+    "judgedAt": "2026-12-08",
+    "model": "jev",
+    "noul": 0.78
   },
   "github:denser-org/rerank-bench-jev": {
     "judgedAt": "2026-09-22",
@@ -23894,6 +23914,11 @@
     "model": "jev",
     "noul": 0.62
   },
+  "github:kamilrybacki/use-jev": {
+    "judgedAt": "2026-12-08",
+    "model": "jev",
+    "noul": 0.9
+  },
   "github:kangana1024/showkhun-jev-workshop": {
     "judgedAt": "2026-09-27",
     "model": "jev",
@@ -24909,6 +24934,11 @@
     "model": "jev",
     "noul": 0.92
   },
+  "github:l1veIn/kotone-plugin-jev": {
+    "judgedAt": "2026-12-08",
+    "model": "jev",
+    "noul": 0.94
+  },
   "github:lab-dados/jev-anotacao-sentencas": {
     "judgedAt": "2026-09-20",
     "model": "jev",
@@ -24963,6 +24993,11 @@
     "judgedAt": "2026-09-20",
     "model": "jev",
     "noul": 0.14
+  },
+  "github:laosu888/anshangjian-chat-copilot": {
+    "judgedAt": "2026-12-08",
+    "model": "jev",
+    "noul": 0.85
   },
   "github:laplace0x/awesome-agent-trading": {
     "judgedAt": "2026-09-27",
@@ -28673,6 +28708,11 @@
     "judgedAt": "2026-09-26",
     "model": "jev",
     "noul": 0.78
+  },
+  "github:om-ai-lab/VLX-Decide": {
+    "judgedAt": "2026-12-08",
+    "model": "jev",
+    "noul": 0.27
   },
   "github:omarfischer4315/jevcore": {
     "judgedAt": "2026-10-17",
@@ -34904,6 +34944,11 @@
     "model": "jev",
     "noul": 0.9
   },
+  "github:uhteddy/anything-else": {
+    "judgedAt": "2026-12-08",
+    "model": "jev",
+    "noul": 0.03
+  },
   "github:uilhamello/jev-sanitizer": {
     "judgedAt": "2026-09-27",
     "model": "jev",
@@ -35593,6 +35638,11 @@
     "judgedAt": "2026-10-14",
     "model": "jev",
     "noul": 0.42
+  },
+  "github:vkehfdl1/jev-reranker": {
+    "judgedAt": "2026-12-08",
+    "model": "jev",
+    "noul": 0.88
   },
   "github:vkpdeveloper/mrsecret": {
     "judgedAt": "2026-09-20",
