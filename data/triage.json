@@ -4529,6 +4529,11 @@
     "model": "jev",
     "noul": 0.93
   },
+  "github:IIIIOvOIIII/RimeJev": {
+    "judgedAt": "2026-12-10",
+    "model": "jev",
+    "noul": 0.71
+  },
   "github:IIXINGCHEN/jev-mcp": {
     "judgedAt": "2026-10-06",
     "model": "jev",
@@ -16759,6 +16764,11 @@
     "model": "jev",
     "noul": 0.89
   },
+  "github:devanshupathak9/jev-reranker": {
+    "judgedAt": "2026-12-10",
+    "model": "jev",
+    "noul": 0.94
+  },
   "github:devardagur/jev-inbox": {
     "judgedAt": "2026-10-02",
     "model": "jev",
@@ -21414,6 +21424,11 @@
     "model": "jev",
     "noul": 0.93
   },
+  "github:hsantinello/mini-vidas": {
+    "judgedAt": "2026-12-10",
+    "model": "jev",
+    "noul": 0.05
+  },
   "github:hsmoviich/omp-maestro": {
     "judgedAt": "2026-10-29",
     "model": "jev",
@@ -24658,6 +24673,11 @@
     "judgedAt": "2026-09-22",
     "model": "jev",
     "noul": 0.78
+  },
+  "github:konippi/qwen-audio-jev-playground": {
+    "judgedAt": "2026-12-10",
+    "model": "jev",
+    "noul": 0.4
   },
   "github:konstantinosbotonakis/codex-context-diet": {
     "judgedAt": "2026-10-11",
@@ -29584,6 +29604,11 @@
     "model": "jev",
     "noul": 0.81
   },
+  "github:pingpongtable/frontdesk-ai-agent": {
+    "judgedAt": "2026-12-10",
+    "model": "jev",
+    "noul": 0.89
+  },
   "github:pininkara/Jev-Trades": {
     "judgedAt": "2026-10-03",
     "model": "jev",
@@ -29728,6 +29753,11 @@
     "judgedAt": "2026-09-27",
     "model": "jev",
     "noul": 0.88
+  },
+  "github:polku-learning/jev-browser": {
+    "judgedAt": "2026-12-10",
+    "model": "jev",
+    "noul": 0.91
   },
   "github:polymorfis/krito": {
     "judgedAt": "2026-09-29",
@@ -32718,6 +32748,11 @@
     "judgedAt": "2026-09-27",
     "model": "jev",
     "noul": 0.57
+  },
+  "github:sinhaarya04/jev-mcp": {
+    "judgedAt": "2026-12-10",
+    "model": "jev",
+    "noul": 0.95
   },
   "github:sinnaruggggg/mytrade": {
     "judgedAt": "2026-10-03",
@@ -36988,6 +37023,11 @@
     "judgedAt": "2026-09-20",
     "model": "jev",
     "noul": 0.89
+  },
+  "github:ysu7120-lab/Jev-Agent-auto-Orchestration": {
+    "judgedAt": "2026-12-10",
+    "model": "jev",
+    "noul": 0.81
   },
   "github:ysu7120-lab/Jev-Agent-auto-ocastration": {
     "judgedAt": "2026-12-07",
