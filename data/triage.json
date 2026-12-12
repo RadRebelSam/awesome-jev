@@ -904,6 +904,11 @@
     "model": "jev",
     "noul": 0.85
   },
+  "github:AivoraLab/aivora-harness": {
+    "judgedAt": "2026-12-12",
+    "model": "jev",
+    "noul": 0.86
+  },
   "github:Ajasra/jev-hooks": {
     "judgedAt": "2026-09-25",
     "model": "jev",
@@ -1933,6 +1938,11 @@
     "judgedAt": "2026-11-17",
     "model": "jev",
     "noul": 0.13
+  },
+  "github:BillCharlie/jev-workshop": {
+    "judgedAt": "2026-12-12",
+    "model": "jev",
+    "noul": 0.37
   },
   "github:BillionsBobby/JevRouter": {
     "judgedAt": "2026-09-20",
@@ -6959,6 +6969,16 @@
     "model": "jev",
     "noul": 0.28
   },
+  "github:Nhat-Nguyet/guardrail-rag-jev": {
+    "judgedAt": "2026-12-12",
+    "model": "jev",
+    "noul": 0.91
+  },
+  "github:Nhat-Nguyet/product-skill-jev": {
+    "judgedAt": "2026-12-12",
+    "model": "jev",
+    "noul": 0.44
+  },
   "github:NiazMorshed2007/jcr": {
     "judgedAt": "2026-09-21",
     "model": "jev",
@@ -7898,6 +7918,11 @@
     "judgedAt": "2026-09-23",
     "model": "jev",
     "noul": 0.03
+  },
+  "github:Q-17/ontologyjev": {
+    "judgedAt": "2026-12-12",
+    "model": "jev",
+    "noul": 0.69
   },
   "github:QAInsights/typesafe-java-sdk": {
     "judgedAt": "2026-11-01",
@@ -11223,6 +11248,11 @@
     "judgedAt": "2026-09-20",
     "model": "jev",
     "noul": 0.82
+  },
+  "github:abhydesai/jev-text-classification": {
+    "judgedAt": "2026-12-12",
+    "model": "jev",
+    "noul": 0.96
   },
   "github:ably-labs/jev-pong": {
     "judgedAt": "2026-09-20",
@@ -14879,6 +14909,11 @@
     "model": "jev",
     "noul": 0.9
   },
+  "github:charles161/skot": {
+    "judgedAt": "2026-12-12",
+    "model": "jev",
+    "noul": 0.05
+  },
   "github:charlesDabard/jev": {
     "judgedAt": "2026-10-08",
     "model": "jev",
@@ -15768,6 +15803,11 @@
     "judgedAt": "2026-10-26",
     "model": "jev",
     "noul": 0.2
+  },
+  "github:croma-labs/croma-jev": {
+    "judgedAt": "2026-12-12",
+    "model": "jev",
+    "noul": 0.75
   },
   "github:crow-hq/llm-wiki-v2": {
     "judgedAt": "2026-11-01",
@@ -17318,6 +17358,11 @@
     "judgedAt": "2026-09-21",
     "model": "jev",
     "noul": 0.92
+  },
+  "github:dougwithseismic/hookvault": {
+    "judgedAt": "2026-12-12",
+    "model": "jev",
+    "noul": 0.93
   },
   "github:dpchamps-vibe-city/jev-heuristic-research": {
     "judgedAt": "2026-10-26",
@@ -22023,6 +22068,11 @@
     "judgedAt": "2026-09-22",
     "model": "jev",
     "noul": 0.79
+  },
+  "github:int-wc/Vi-Guard": {
+    "judgedAt": "2026-12-12",
+    "model": "jev",
+    "noul": 0.93
   },
   "github:int-wc/src-guard-jev": {
     "judgedAt": "2026-11-27",
@@ -28874,6 +28924,11 @@
     "model": "jev",
     "noul": 0.91
   },
+  "github:onlydole/goodhunch": {
+    "judgedAt": "2026-12-12",
+    "model": "jev",
+    "noul": 0.82
+  },
   "github:onlyjq04/jev-agent-hooks": {
     "judgedAt": "2026-10-11",
     "model": "jev",
@@ -31209,6 +31264,11 @@
     "model": "jev",
     "noul": 0.84
   },
+  "github:rohittiwari-dev/jev-recommender": {
+    "judgedAt": "2026-12-12",
+    "model": "jev",
+    "noul": 0.92
+  },
   "github:rojzzzzz/SchemaDiagnoser": {
     "judgedAt": "2026-10-27",
     "model": "jev",
@@ -32419,6 +32479,11 @@
     "model": "jev",
     "noul": 0.59
   },
+  "github:shengxiao20/dsh-session-memory": {
+    "judgedAt": "2026-12-12",
+    "model": "jev",
+    "noul": 0.29
+  },
   "github:shengxiao20/pi-session-memory": {
     "judgedAt": "2026-10-20",
     "model": "jev",
@@ -32843,6 +32908,16 @@
     "judgedAt": "2026-09-20",
     "model": "jev",
     "noul": 0.84
+  },
+  "github:skillrepos/oss1": {
+    "judgedAt": "2026-12-12",
+    "model": "jev",
+    "noul": 0.25
+  },
+  "github:skjavedih/linkedin-jbo-search": {
+    "judgedAt": "2026-12-12",
+    "model": "jev",
+    "noul": 0.93
   },
   "github:sksq96/jevgram": {
     "judgedAt": "2026-09-22",
@@ -34198,6 +34273,11 @@
     "judgedAt": "2026-09-20",
     "model": "jev",
     "noul": 0.84
+  },
+  "github:tetra878/mindfree-qa": {
+    "judgedAt": "2026-12-12",
+    "model": "jev",
+    "noul": 0.08
   },
   "github:tetsuya-dev-jp/jev-pacman": {
     "judgedAt": "2026-09-20",
