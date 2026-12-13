@@ -3,7 +3,7 @@
 Candidates that scored above the noise floor but below the auto-include threshold.
 Settle one by adding its id to `approve` or `reject` in `data/manual.json`.
 
-Generated 2026-12-12 - 844 waiting, showing the top 200.
+Generated 2026-12-13 - 848 waiting, showing the top 200.
 
 - **[Atulmishra22/jev-lite](https://github.com/Atulmishra22/jev-lite)** - score 17.8 · 0 stars
   - Production-grade System One decision engine inspired by TypeSafe AI. Evaluates state and typed questions in a single forward pass with zero generation latency.
@@ -125,6 +125,9 @@ Generated 2026-12-12 - 844 waiting, showing the top 200.
 - **[nikkoxgonzales/jev-certify](https://github.com/nikkoxgonzales/jev-certify)** - score 15.3 · 1 stars
   - Finite-sample guarantees for Jev (TypeSafe's System One). Conformal risk control turns calibrated probabilities into certified routing thresholds; prediction-powered inference audits them. 2,412 decisions on CLINC150 for $0.23 — including the shift and prevalence cases where the guarantee breaks.
   - `github:nikkoxgonzales/jev-certify` · typesafe-domain(readme):+2.1, jev-token:+8.1, calibrated:+5.1
+- **[Okura66/kahn1](https://github.com/Okura66/kahn1)** - score 15.3 · 0 stars
+  - Open-source System 1 model: typed decisions with calibrated probabilities from one forward pass.
+  - `github:Okura66/kahn1` · system-one:+6.8, jev-token:+3.4, calibrated:+3, typed-decision:+5.1, archived:-3
 - **[warsang/jev-web](https://github.com/warsang/jev-web)** - score 15.3 · 1 stars
   - Run open-jev- and Laya-shaped typed-decision models in the browser: one state plus typed questions in, calibrated probabilities out.
   - `github:warsang/jev-web` · jev-token:+6.1, calibrated:+4.1, typed-decision:+5.1
@@ -341,9 +344,6 @@ Generated 2026-12-12 - 844 waiting, showing the top 200.
 - **[Jev-Engineering/layev](https://github.com/Jev-Engineering/layev)** - score 13.1 · 1 stars
   - Open research implementation of parallel typed decisions and calibration inspired by Kev and Laya
   - `github:Jev-Engineering/layev` · jev-product:+4, jev-token:+6.1, typed-decision:+3
-- **[yeyan00/Jev-Decision](https://github.com/yeyan00/Jev-Decision)** - score 13.1 · 2 stars
-  - Jev-Decision focuses on one thing missing from most current Jev-style open models: a unified decision interface across text and vision.
-  - `github:yeyan00/Jev-Decision` · jev-product:+4, jev-token:+8.1, calibrated(readme):+1
 - **[zhiyaoli0221/fin-one](https://github.com/zhiyaoli0221/fin-one)** - score 13.1 · 1 stars
   - FinOne：基于单-token logprobs 的 Jev 风格金融决策层，将本地 GGUF 或 OpenAI 兼容 LLM 转换为快速、低成本的类型化概率决策。A fast, low-cost Jev-inspired finance decision layer for local GGUF and OpenAI-compatible LLMs.
   - `github:zhiyaoli0221/fin-one` · typesafe-domain(readme):+2.1, system-one(readme):+1.8, jev-token:+6.1, calibrated(readme):+1, typed-decision(readme):+2.1
@@ -368,7 +368,7 @@ Generated 2026-12-12 - 844 waiting, showing the top 200.
 - **[priorbench/jev](https://github.com/priorbench/jev)** - score 12.9 · 1 stars
   - Independent, pre-registered evaluation of TypeSafe AI's Jev. 5,721 calls, 21 experiments, 50 predictions registered before collection. Raw data included.
   - `github:priorbench/jev` · typesafe-name:+6.8, jev-token:+6.1
-- **[YimingYAN/jev-plugin](https://github.com/YimingYAN/jev-plugin)** - score 12.9 · 0 stars
+- **[YimingYAN/jev-plugin](https://github.com/YimingYAN/jev-plugin)** - score 12.9 · 1 stars
   - Claude Code plugin for designing use cases on Jev, TypeSafe AI's decision model
   - `github:YimingYAN/jev-plugin` · typesafe-name:+6.8, jev-token:+6.1
 - **[EugeneM1/PriceVow](https://github.com/EugeneM1/PriceVow)** - score 12.7 · 0 stars
@@ -407,6 +407,9 @@ Generated 2026-12-12 - 844 waiting, showing the top 200.
 - **[Faiziahmad/jev-projects](https://github.com/Faiziahmad/jev-projects)** - score 12.4 · 1 stars
   - 7 projects built with TypeSafe Jev — dev tools and games
   - `github:Faiziahmad/jev-projects` · typesafe-domain(readme):+4.2, jev-token:+6.1, calibrated(readme):+2.1
+- **[jerepaira/local-jev](https://github.com/jerepaira/local-jev)** - score 12.4 · 0 stars
+  - Local decision layer + MCP server: typed decisions (choice/score/yes-no) with probabilities from any local LLM
+  - `github:jerepaira/local-jev` · typesafe-name(readme):+1.8, jev-product(readme):+1.4, jev-token:+4.1, typed-decision:+5.1
 - **[mustapha-rashiduddin/jev-nixos-setup](https://github.com/mustapha-rashiduddin/jev-nixos-setup)** - score 12.4 · 0 stars
   - Running Jev (TypeSafe System One) from a NixOS flake: packaging, CLI, sops key storage
   - `github:mustapha-rashiduddin/jev-nixos-setup` · typesafe-domain(readme):+2.1, typesafe-name(readme):+1.8, jev-product(readme):+1.4, jev-token:+6.1, typed-decision(readme):+1
@@ -602,6 +605,3 @@ Generated 2026-12-12 - 844 waiting, showing the top 200.
 - **[ayaan0604/vibe-check](https://github.com/ayaan0604/vibe-check)** - score 11.1 · 0 stars
   - AI powered instagram comment intelligence platform using System One models like Jev and Laya
   - `github:ayaan0604/vibe-check` · system-one:+5, jev-token:+6.1
-- **[coljac/jevvit](https://github.com/coljac/jevvit)** - score 11.1 · 2 stars
-  - Filter Reddit with a fast, cheap AI: a Firefox and Chrome extension that asks Jev about each story and collapses the ones you don't want to see.
-  - `github:coljac/jevvit` · typesafe-domain(readme):+4.2, jev-product(readme):+2.8, jev-token:+4.1

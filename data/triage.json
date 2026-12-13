@@ -569,6 +569,11 @@
     "model": "jev",
     "noul": 0.72
   },
+  "github:AS214933/astrbot-betterchat": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.93
+  },
   "github:ASV-Labs/ask-jev-series": {
     "judgedAt": "2026-09-21",
     "model": "jev",
@@ -1093,6 +1098,11 @@
     "judgedAt": "2026-09-30",
     "model": "jev",
     "noul": 0.62
+  },
+  "github:AlperKartkaya/ServicePilot": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.63
   },
   "github:Alpha-Harper-Franklin/jev-drive": {
     "judgedAt": "2026-09-21",
@@ -3059,6 +3069,11 @@
     "model": "jev",
     "noul": 0.79
   },
+  "github:Dhaiwat10/pi-jev": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.92
+  },
   "github:DhanushNehru/jev-sec-audit": {
     "judgedAt": "2026-09-24",
     "model": "jev",
@@ -4654,6 +4669,11 @@
     "model": "jev",
     "noul": 0.94
   },
+  "github:Interactedia/jev-mail": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.93
+  },
   "github:InternLM/Intern-Decision": {
     "judgedAt": "2026-09-27",
     "model": "jev",
@@ -5913,6 +5933,11 @@
     "judgedAt": "2026-10-13",
     "model": "jev",
     "noul": 0.26
+  },
+  "github:Lanternko/jev-hearthstone": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.93
   },
   "github:Larkspur-Wang/Jev_steer_or_queue": {
     "judgedAt": "2026-09-24",
@@ -9599,6 +9624,11 @@
     "model": "jev",
     "noul": 0.86
   },
+  "github:Taufique-Ansari/dunjev": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.93
+  },
   "github:Tdual/fuzzyif": {
     "judgedAt": "2026-10-11",
     "model": "jev",
@@ -9648,6 +9678,11 @@
     "judgedAt": "2026-09-23",
     "model": "jev",
     "noul": 0.79
+  },
+  "github:ThalesAugusto0/typesafe-router-pipeline": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.91
   },
   "github:Thanh-Mathieu95/jev-model-tokengate": {
     "judgedAt": "2026-09-21",
@@ -10164,6 +10199,11 @@
     "model": "jev",
     "noul": 0.32
   },
+  "github:ValenCassa/jev-test": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.88
+  },
   "github:ValiusSciences/abstract-sift": {
     "judgedAt": "2026-11-17",
     "model": "jev",
@@ -10398,6 +10438,11 @@
     "judgedAt": "2026-11-06",
     "model": "jev",
     "noul": 0.29
+  },
+  "github:WeSecureYou/Jev-test": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.92
   },
   "github:WebGrga/btc-jev-signal": {
     "judgedAt": "2026-10-11",
@@ -12154,6 +12199,11 @@
     "model": "jev",
     "noul": 0.93
   },
+  "github:alinademi/jev-decision": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.94
+  },
   "github:alinembs/benchmark-llm-iot-laya-jev": {
     "judgedAt": "2026-10-13",
     "model": "jev",
@@ -13196,6 +13246,11 @@
   },
   "github:asfarsadewa/human-compiler": {
     "judgedAt": "2026-11-01",
+    "model": "jev",
+    "noul": 0.9
+  },
+  "github:ashaazami/river-run-typesafe": {
+    "judgedAt": "2026-12-13",
     "model": "jev",
     "noul": 0.9
   },
@@ -14284,6 +14339,11 @@
     "model": "jev",
     "noul": 0.61
   },
+  "github:brandonbryant12/transcript-scorecard": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.92
+  },
   "github:braulito/jevraulio": {
     "judgedAt": "2026-10-16",
     "model": "jev",
@@ -14838,6 +14898,11 @@
     "judgedAt": "2026-10-11",
     "model": "jev",
     "noul": 0.92
+  },
+  "github:cephalization/phoenix-jev-example": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.91
   },
   "github:cephalization/px-triage": {
     "judgedAt": "2026-10-08",
@@ -15529,6 +15594,11 @@
     "model": "jev",
     "noul": 0.75
   },
+  "github:codycollier/local-system-one-examples": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.75
+  },
   "github:cogcloud-ai/cog-brief-router": {
     "judgedAt": "2026-09-24",
     "model": "jev",
@@ -15738,6 +15808,11 @@
     "judgedAt": "2026-09-27",
     "model": "jev",
     "noul": 0.84
+  },
+  "github:cosmosapien200/jev": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.22
   },
   "github:costrict-plugins-repo/github-trending-typesafe": {
     "judgedAt": "2026-10-20",
@@ -15993,6 +16068,11 @@
     "judgedAt": "2026-09-23",
     "model": "jev",
     "noul": 0.72
+  },
+  "github:dafi/jev-what-hell": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.92
   },
   "github:daftAI2026/awesome-jev": {
     "judgedAt": "2026-09-20",
@@ -17069,6 +17149,16 @@
     "model": "jev",
     "noul": 0.62
   },
+  "github:diluteoxygen/JevCheckers": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.54
+  },
+  "github:diluteoxygen/JevChess": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.56
+  },
   "github:diluteoxygen/JevName": {
     "judgedAt": "2026-09-22",
     "model": "jev",
@@ -17894,6 +17984,11 @@
     "model": "jev",
     "noul": 0.4
   },
+  "github:emoubarak/account-state-check": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.07
+  },
   "github:emoubarak/jev-check": {
     "judgedAt": "2026-10-27",
     "model": "jev",
@@ -17903,6 +17998,11 @@
     "judgedAt": "2026-10-19",
     "model": "jev",
     "noul": 0.89
+  },
+  "github:emoubarak/voice-browser": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.88
   },
   "github:emreozyoruk/hush": {
     "judgedAt": "2026-09-20",
@@ -18843,6 +18943,11 @@
     "judgedAt": "2026-11-01",
     "model": "jev",
     "noul": 0.6
+  },
+  "github:furuCRM-Inc/400ms-agentic-sf": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.8
   },
   "github:furuCRM-Inc/flash-agent-stack": {
     "judgedAt": "2026-09-20",
@@ -20174,6 +20279,11 @@
     "model": "jev",
     "noul": 0.56
   },
+  "github:getanyapi-com/lurk": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.04
+  },
   "github:getexcited/stepwarden": {
     "judgedAt": "2026-09-20",
     "model": "jev",
@@ -20889,6 +20999,11 @@
     "model": "jev",
     "noul": 0.92
   },
+  "github:hangarbay/jev.mcp": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.95
+  },
   "github:hanli-dev/jev-2048": {
     "judgedAt": "2026-09-22",
     "model": "jev",
@@ -21048,6 +21163,11 @@
     "judgedAt": "2026-09-29",
     "model": "jev",
     "noul": 0.46
+  },
+  "github:hatif03/try-typesafe-app": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.28
   },
   "github:havlan/jev-go": {
     "judgedAt": "2026-10-11",
@@ -22499,6 +22619,11 @@
     "model": "jev",
     "noul": 0.82
   },
+  "github:jamakzai12/jevbatch": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.94
+  },
   "github:jamalla/jev-langgraph-ticket-app": {
     "judgedAt": "2026-09-27",
     "model": "jev",
@@ -22669,6 +22794,11 @@
     "model": "jev",
     "noul": 0.94
   },
+  "github:jbellsolutions/jev-agent-kit": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.77
+  },
   "github:jbpayton/jevless": {
     "judgedAt": "2026-10-05",
     "model": "jev",
@@ -22753,6 +22883,11 @@
     "judgedAt": "2026-09-23",
     "model": "jev",
     "noul": 0.94
+  },
+  "github:jerepaira/local-jev": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.6
   },
   "github:jerichosiahaya/naluri": {
     "judgedAt": "2026-09-30",
@@ -24079,6 +24214,11 @@
     "model": "jev",
     "noul": 0.91
   },
+  "github:karthikBalasubramanian/jev-tutorials": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.84
+  },
   "github:kartik-modi/jev-sudo": {
     "judgedAt": "2026-10-12",
     "model": "jev",
@@ -25134,6 +25274,11 @@
     "model": "jev",
     "noul": 0.03
   },
+  "github:lastone3939/typesafe-financial-crime-ja": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.09
+  },
   "github:laulauland/s1": {
     "judgedAt": "2026-11-11",
     "model": "jev",
@@ -25804,6 +25949,11 @@
     "model": "jev",
     "noul": 0.66
   },
+  "github:luanewb/jevai": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.89
+  },
   "github:luantak/is-malicious": {
     "judgedAt": "2026-09-20",
     "model": "jev",
@@ -26404,6 +26554,11 @@
     "model": "jev",
     "noul": 0.22
   },
+  "github:marcus/frost": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.89
+  },
   "github:mariaanastasiou78/Jev-Mem": {
     "judgedAt": "2026-10-17",
     "model": "jev",
@@ -26638,6 +26793,11 @@
     "judgedAt": "2026-09-20",
     "model": "jev",
     "noul": 0.88
+  },
+  "github:maustin10/OpenSystem1-classifier": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.85
   },
   "github:mavericksxx/typesafe-jev-history-globe": {
     "judgedAt": "2026-10-12",
@@ -27349,6 +27509,11 @@
     "model": "jev",
     "noul": 0.92
   },
+  "github:mohit-singh-13/Testing-Jev": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.93
+  },
   "github:mohit67890/imajev": {
     "judgedAt": "2026-09-26",
     "model": "jev",
@@ -27719,6 +27884,11 @@
     "model": "jev",
     "noul": 0.67
   },
+  "github:mura012/jev-test": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.9
+  },
   "github:murabcd/fev": {
     "judgedAt": "2026-10-31",
     "model": "jev",
@@ -27753,6 +27923,11 @@
     "judgedAt": "2026-09-24",
     "model": "jev",
     "noul": 0.88
+  },
+  "github:murtaza-bagwala/jev-demo-apps": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.82
   },
   "github:muse0509/jev-preflight": {
     "judgedAt": "2026-09-20",
@@ -29199,6 +29374,11 @@
     "model": "jev",
     "noul": 0.89
   },
+  "github:pahndev/Type-Safe-Maze-Demo-": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.94
+  },
   "github:palermoalfio94/JevVision": {
     "judgedAt": "2026-11-16",
     "model": "jev",
@@ -29458,6 +29638,11 @@
     "judgedAt": "2026-10-10",
     "model": "jev",
     "noul": 0.86
+  },
+  "github:pedrorau/feedback-radar-jev": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.9
   },
   "github:peejaywk/jev-classifier-demo": {
     "judgedAt": "2026-09-29",
@@ -32394,6 +32579,11 @@
     "model": "jev",
     "noul": 0.83
   },
+  "github:shaheersystems/jev-test": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.93
+  },
   "github:shaifulshabuj/jev-test": {
     "judgedAt": "2026-09-23",
     "model": "jev",
@@ -32608,6 +32798,11 @@
     "judgedAt": "2026-09-20",
     "model": "jev",
     "noul": 0.94
+  },
+  "github:shivanathd/jev-playground": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.9
   },
   "github:shivdeepnv/llm-vs-jev-email-triage": {
     "judgedAt": "2026-09-25",
@@ -33659,6 +33854,11 @@
     "model": "jev",
     "noul": 0.89
   },
+  "github:sujay399/typesafe-oncall-plugin": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.9
+  },
   "github:sukritisehgal-28/jev-dashboards": {
     "judgedAt": "2026-10-26",
     "model": "jev",
@@ -33923,6 +34123,11 @@
     "judgedAt": "2026-09-22",
     "model": "jev",
     "noul": 0.52
+  },
+  "github:syndicalt/winnow": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.91
   },
   "github:synrise25/rss-pod": {
     "judgedAt": "2026-09-29",
@@ -34829,6 +35034,11 @@
     "model": "jev",
     "noul": 0.54
   },
+  "github:treyfour/jevgenui": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.9
+  },
   "github:trietphan/jev-claw": {
     "judgedAt": "2026-10-11",
     "model": "jev",
@@ -35063,6 +35273,11 @@
     "judgedAt": "2026-09-20",
     "model": "jev",
     "noul": 0.96
+  },
+  "github:typesafe-docs/typesafeai": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.09
   },
   "github:typesafe-inc/JEV-27B-Desktop": {
     "judgedAt": "2026-10-31",
@@ -35563,6 +35778,11 @@
     "judgedAt": "2026-09-26",
     "model": "jev",
     "noul": 0.91
+  },
+  "github:vertexcover-io/who-is-hiring": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.84
   },
   "github:vertikon/jev-sdk": {
     "judgedAt": "2026-09-29",
@@ -37014,6 +37234,11 @@
     "model": "jev",
     "noul": 0.85
   },
+  "github:yoans/jev-lab": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.95
+  },
   "github:yoaugust/computer-use-testing": {
     "judgedAt": "2026-10-12",
     "model": "jev",
@@ -37448,6 +37673,11 @@
     "judgedAt": "2026-10-09",
     "model": "jev",
     "noul": 0.91
+  },
+  "github:zetxek/systemone": {
+    "judgedAt": "2026-12-13",
+    "model": "jev",
+    "noul": 0.04
   },
   "github:zhairy/dsh-agent-swarm": {
     "judgedAt": "2026-10-26",
