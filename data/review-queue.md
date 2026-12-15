@@ -3,7 +3,7 @@
 Candidates that scored above the noise floor but below the auto-include threshold.
 Settle one by adding its id to `approve` or `reject` in `data/manual.json`.
 
-Generated 2026-12-13 - 848 waiting, showing the top 200.
+Generated 2026-12-15 - 848 waiting, showing the top 200.
 
 - **[Atulmishra22/jev-lite](https://github.com/Atulmishra22/jev-lite)** - score 17.8 · 0 stars
   - Production-grade System One decision engine inspired by TypeSafe AI. Evaluates state and typed questions in a single forward pass with zero generation latency.
@@ -125,9 +125,6 @@ Generated 2026-12-13 - 848 waiting, showing the top 200.
 - **[nikkoxgonzales/jev-certify](https://github.com/nikkoxgonzales/jev-certify)** - score 15.3 · 1 stars
   - Finite-sample guarantees for Jev (TypeSafe's System One). Conformal risk control turns calibrated probabilities into certified routing thresholds; prediction-powered inference audits them. 2,412 decisions on CLINC150 for $0.23 — including the shift and prevalence cases where the guarantee breaks.
   - `github:nikkoxgonzales/jev-certify` · typesafe-domain(readme):+2.1, jev-token:+8.1, calibrated:+5.1
-- **[Okura66/kahn1](https://github.com/Okura66/kahn1)** - score 15.3 · 0 stars
-  - Open-source System 1 model: typed decisions with calibrated probabilities from one forward pass.
-  - `github:Okura66/kahn1` · system-one:+6.8, jev-token:+3.4, calibrated:+3, typed-decision:+5.1, archived:-3
 - **[warsang/jev-web](https://github.com/warsang/jev-web)** - score 15.3 · 1 stars
   - Run open-jev- and Laya-shaped typed-decision models in the browser: one state plus typed questions in, calibrated probabilities out.
   - `github:warsang/jev-web` · jev-token:+6.1, calibrated:+4.1, typed-decision:+5.1
@@ -605,3 +602,6 @@ Generated 2026-12-13 - 848 waiting, showing the top 200.
 - **[ayaan0604/vibe-check](https://github.com/ayaan0604/vibe-check)** - score 11.1 · 0 stars
   - AI powered instagram comment intelligence platform using System One models like Jev and Laya
   - `github:ayaan0604/vibe-check` · system-one:+5, jev-token:+6.1
+- **[coljac/jevvit](https://github.com/coljac/jevvit)** - score 11.1 · 2 stars
+  - Filter Reddit with a fast, cheap AI: a Firefox and Chrome extension that asks Jev about each story and collapses the ones you don't want to see.
+  - `github:coljac/jevvit` · typesafe-domain(readme):+4.2, jev-product(readme):+2.8, jev-token:+4.1
