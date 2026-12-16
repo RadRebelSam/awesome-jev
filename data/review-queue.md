@@ -3,7 +3,7 @@
 Candidates that scored above the noise floor but below the auto-include threshold.
 Settle one by adding its id to `approve` or `reject` in `data/manual.json`.
 
-Generated 2026-12-15 - 848 waiting, showing the top 200.
+Generated 2026-12-16 - 849 waiting, showing the top 200.
 
 - **[Atulmishra22/jev-lite](https://github.com/Atulmishra22/jev-lite)** - score 17.8 · 0 stars
   - Production-grade System One decision engine inspired by TypeSafe AI. Evaluates state and typed questions in a single forward pass with zero generation latency.
@@ -339,7 +339,7 @@ Generated 2026-12-15 - 848 waiting, showing the top 200.
   - Boolean PHI screening with configurable System One models and agent skill
   - `github:isaiahbernados/phi-gate` · typesafe-domain(readme):+4.2, system-one:+6.8, jev-token(readme):+2.1
 - **[Jev-Engineering/layev](https://github.com/Jev-Engineering/layev)** - score 13.1 · 1 stars
-  - Open research implementation of parallel typed decisions and calibration inspired by Kev and Laya
+  - Serve an open research API for parallel typed decisions and calibration inspired by Kev and Laya.
   - `github:Jev-Engineering/layev` · jev-product:+4, jev-token:+6.1, typed-decision:+3
 - **[zhiyaoli0221/fin-one](https://github.com/zhiyaoli0221/fin-one)** - score 13.1 · 1 stars
   - FinOne：基于单-token logprobs 的 Jev 风格金融决策层，将本地 GGUF 或 OpenAI 兼容 LLM 转换为快速、低成本的类型化概率决策。A fast, low-cost Jev-inspired finance decision layer for local GGUF and OpenAI-compatible LLMs.
@@ -365,7 +365,7 @@ Generated 2026-12-15 - 848 waiting, showing the top 200.
 - **[priorbench/jev](https://github.com/priorbench/jev)** - score 12.9 · 1 stars
   - Independent, pre-registered evaluation of TypeSafe AI's Jev. 5,721 calls, 21 experiments, 50 predictions registered before collection. Raw data included.
   - `github:priorbench/jev` · typesafe-name:+6.8, jev-token:+6.1
-- **[YimingYAN/jev-plugin](https://github.com/YimingYAN/jev-plugin)** - score 12.9 · 1 stars
+- **[YimingYAN/jev-plugin](https://github.com/YimingYAN/jev-plugin)** - score 12.9 · 2 stars
   - Claude Code plugin for designing use cases on Jev, TypeSafe AI's decision model
   - `github:YimingYAN/jev-plugin` · typesafe-name:+6.8, jev-token:+6.1
 - **[EugeneM1/PriceVow](https://github.com/EugeneM1/PriceVow)** - score 12.7 · 0 stars
