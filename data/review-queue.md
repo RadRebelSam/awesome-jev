@@ -3,7 +3,7 @@
 Candidates that scored above the noise floor but below the auto-include threshold.
 Settle one by adding its id to `approve` or `reject` in `data/manual.json`.
 
-Generated 2026-12-16 - 849 waiting, showing the top 200.
+Generated 2026-12-16 - 852 waiting, showing the top 200.
 
 - **[Atulmishra22/jev-lite](https://github.com/Atulmishra22/jev-lite)** - score 17.8 · 0 stars
   - Production-grade System One decision engine inspired by TypeSafe AI. Evaluates state and typed questions in a single forward pass with zero generation latency.
@@ -294,7 +294,7 @@ Generated 2026-12-16 - 849 waiting, showing the top 200.
   - Jev + Metabase : modèles sémantiques / semantic models / modelos semánticos
   - `github:gbesse/metabase-jev-models` · jev-product:+5.4, jev-token:+8.1
 - **[Jev-Engineering/jev-sentinel](https://github.com/Jev-Engineering/jev-sentinel)** - score 13.5 · 0 stars
-  - Multi-harness installer and security evaluator that keeps agent authorization with the host; reference implementation
+  - Monitor coding-agent boundaries and evaluate risk while keeping host authorization in control.
   - `github:Jev-Engineering/jev-sentinel` · jev-product:+5.4, jev-token:+8.1
 - **[lwf225-source/jev-codex-router](https://github.com/lwf225-source/jev-codex-router)** - score 13.5 · 1 stars
   - Experimental TypeSafe Jev model routing for Codex Desktop: per-task model and reasoning selection, complex-task planning, subagent dispatch, and fallback.
@@ -563,6 +563,9 @@ Generated 2026-12-16 - 849 waiting, showing the top 200.
 - **[fatihaybsn/Avalon](https://github.com/fatihaybsn/Avalon)** - score 11.4 · 1 stars
   - Personal AI workspace (on your own server): voice and text chat, verified computer tasks via Hermes Agent, scheduled research, JEV-powered computer use, and a semantic Markdown-based knowledge brain — desktop and Android.
   - `github:fatihaybsn/Avalon` · jev-product:+4, jev-token:+7.4
+- **[JEV-27B/JEV-27B-Desktop](https://github.com/JEV-27B/JEV-27B-Desktop)** - score 11.4 · 1 stars
+  - JEV-27B-Desktop local GGUF runner and Q4/Q8 VRAM quant planner for JEV 27B instruct and vision-language sessions via Ollama.
+  - `github:JEV-27B/JEV-27B-Desktop` · jev-product:+4, jev-token:+7.4
 - **[911218sky/dsh-jev-compaction](https://github.com/911218sky/dsh-jev-compaction)** - score 11.3 · 0 stars
   - Jev-style semantic tool-result pruning for DeepSeek Harness (FLock openai backend default)
   - `github:911218sky/dsh-jev-compaction` · typesafe-domain(readme):+4.2, jev-token:+6.1, typed-decision(readme):+1
@@ -602,6 +605,3 @@ Generated 2026-12-16 - 849 waiting, showing the top 200.
 - **[ayaan0604/vibe-check](https://github.com/ayaan0604/vibe-check)** - score 11.1 · 0 stars
   - AI powered instagram comment intelligence platform using System One models like Jev and Laya
   - `github:ayaan0604/vibe-check` · system-one:+5, jev-token:+6.1
-- **[coljac/jevvit](https://github.com/coljac/jevvit)** - score 11.1 · 2 stars
-  - Filter Reddit with a fast, cheap AI: a Firefox and Chrome extension that asks Jev about each story and collapses the ones you don't want to see.
-  - `github:coljac/jevvit` · typesafe-domain(readme):+4.2, jev-product(readme):+2.8, jev-token:+4.1

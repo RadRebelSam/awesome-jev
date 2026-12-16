@@ -1959,6 +1959,11 @@
     "model": "jev",
     "noul": 0.37
   },
+  "github:BillNDD/jev-bug-hunter": {
+    "judgedAt": "2026-12-16",
+    "model": "jev",
+    "noul": 0.94
+  },
   "github:BillionsBobby/JevRouter": {
     "judgedAt": "2026-09-20",
     "model": "jev",
@@ -3378,6 +3383,11 @@
     "judgedAt": "2026-09-26",
     "model": "jev",
     "noul": 0.86
+  },
+  "github:Eliot5566/paper-radar": {
+    "judgedAt": "2026-12-16",
+    "model": "jev",
+    "noul": 0.03
   },
   "github:Eliot5566/s1kit": {
     "judgedAt": "2026-10-29",
@@ -4818,6 +4828,11 @@
     "judgedAt": "2026-09-26",
     "model": "jev",
     "noul": 0.91
+  },
+  "github:JEV-27B/JEV-27B-Desktop": {
+    "judgedAt": "2026-12-16",
+    "model": "jev",
+    "noul": 0.64
   },
   "github:JGalego/J3v": {
     "judgedAt": "2026-09-24",
@@ -10228,6 +10243,11 @@
     "judgedAt": "2026-09-26",
     "model": "jev",
     "noul": 0.64
+  },
+  "github:VIVPM/curalink-medical-assistant": {
+    "judgedAt": "2026-12-16",
+    "model": "jev",
+    "noul": 0.04
   },
   "github:VTSTech/AgentKthx": {
     "judgedAt": "2026-09-21",
@@ -17123,6 +17143,11 @@
     "judgedAt": "2026-10-01",
     "model": "jev",
     "noul": 0.82
+  },
+  "github:dfolloni82/x-filter": {
+    "judgedAt": "2026-12-16",
+    "model": "jev",
+    "noul": 0.88
   },
   "github:dfranco-projects/jev-guardbench": {
     "judgedAt": "2026-09-23",
@@ -28789,6 +28814,11 @@
     "model": "jev",
     "noul": 0.68
   },
+  "github:nomanjack/smart-paste": {
+    "judgedAt": "2026-12-16",
+    "model": "jev",
+    "noul": 0.9
+  },
   "github:nomanjack/wisp": {
     "judgedAt": "2026-11-13",
     "model": "jev",
@@ -32779,6 +32809,11 @@
     "model": "jev",
     "noul": 0.73
   },
+  "github:sharith45/atlas-Assistant": {
+    "judgedAt": "2026-12-16",
+    "model": "jev",
+    "noul": 0.09
+  },
   "github:sharma-open-source/s1pilot": {
     "judgedAt": "2026-10-15",
     "model": "jev",
@@ -33628,6 +33663,11 @@
     "judgedAt": "2026-11-30",
     "model": "jev",
     "noul": 0.31
+  },
+  "github:sqwishai/jev-tokenizer-analysis": {
+    "judgedAt": "2026-12-16",
+    "model": "jev",
+    "noul": 0.59
   },
   "github:sriannamalai/Jev.UI": {
     "judgedAt": "2026-09-21",
@@ -36953,6 +36993,11 @@
     "judgedAt": "2026-09-23",
     "model": "jev",
     "noul": 0.05
+  },
+  "github:xenstar/second-judge": {
+    "judgedAt": "2026-12-16",
+    "model": "jev",
+    "noul": 0.54
   },
   "github:xergioalex/jev-lab": {
     "judgedAt": "2026-09-20",
