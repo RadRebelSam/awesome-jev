@@ -3,7 +3,7 @@
 Candidates that scored above the noise floor but below the auto-include threshold.
 Settle one by adding its id to `approve` or `reject` in `data/manual.json`.
 
-Generated 2026-12-16 - 852 waiting, showing the top 200.
+Generated 2026-12-17 - 855 waiting, showing the top 200.
 
 - **[Atulmishra22/jev-lite](https://github.com/Atulmishra22/jev-lite)** - score 17.8 · 0 stars
   - Production-grade System One decision engine inspired by TypeSafe AI. Evaluates state and typed questions in a single forward pass with zero generation latency.
@@ -458,6 +458,9 @@ Generated 2026-12-16 - 852 waiting, showing the top 200.
 - **[utsavsharma1990/jev-fdaaa-comparison](https://github.com/utsavsharma1990/jev-fdaaa-comparison)** - score 12.2 · 0 stars
   - _no description_
   - `github:utsavsharma1990/jev-fdaaa-comparison` · typesafe-domain(readme):+2.1, typesafe-name(readme):+3.5, jev-product(readme):+1.4, jev-token:+4.1, typed-decision(readme):+2.1, no-description:-1
+- **[yldm-ai/loom](https://github.com/yldm-ai/loom)** - score 12.2 · 1 stars
+  - Generate a landing page from one sentence: an LLM writes the copy, Jev makes the judgement calls, code owns the rules.
+  - `github:yldm-ai/loom` · typesafe-domain(readme):+2.1, jev-product:+4, jev-token:+6.1
 - **[donvito/jev-dev](https://github.com/donvito/jev-dev)** - score 12.1 · 1 stars
   - UI tool you can use to experiment with Jev by Typesafe.ai
   - `github:donvito/jev-dev` · typesafe-domain:+6, jev-token:+6.1
@@ -602,6 +605,3 @@ Generated 2026-12-16 - 852 waiting, showing the top 200.
 - **[anthony-maio/hn-oracle](https://github.com/anthony-maio/hn-oracle)** - score 11.1 · 0 stars
   - Can a typed decision model find every prediction ever made on Hacker News, with calibrated probabilities, for under $3,000? A pre-registered pilot with Jev.
   - `github:anthony-maio/hn-oracle` · jev-token:+4, calibrated:+4.1, typed-decision:+3
-- **[ayaan0604/vibe-check](https://github.com/ayaan0604/vibe-check)** - score 11.1 · 0 stars
-  - AI powered instagram comment intelligence platform using System One models like Jev and Laya
-  - `github:ayaan0604/vibe-check` · system-one:+5, jev-token:+6.1

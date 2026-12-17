@@ -2,12 +2,6 @@
   "runs": [
     {
       "complete": false,
-      "on": "2026-10-17",
-      "sourcesChecked": 14,
-      "sourcesHealthy": 13
-    },
-    {
-      "complete": false,
       "on": "2026-10-18",
       "sourcesChecked": 14,
       "sourcesHealthy": 13
@@ -359,6 +353,12 @@
       "on": "2026-12-16",
       "sourcesChecked": 14,
       "sourcesHealthy": 13
+    },
+    {
+      "complete": false,
+      "on": "2026-12-17",
+      "sourcesChecked": 14,
+      "sourcesHealthy": 13
     }
   ],
   "sources": {
@@ -374,10 +374,11 @@
         218,
         225,
         225,
-        231
+        231,
+        246
       ],
       "kind": "list",
-      "lastCount": 231,
+      "lastCount": 246,
       "lastError": null,
       "lastHealthy": true
     },
@@ -458,7 +459,6 @@
         238,
         238,
         238,
-        238,
         239,
         239,
         239,
@@ -481,10 +481,11 @@
         239,
         241,
         241,
-        241
+        241,
+        242
       ],
       "kind": "list",
-      "lastCount": 241,
+      "lastCount": 242,
       "lastError": null,
       "lastHealthy": true
     },
@@ -496,7 +497,6 @@
         238,
         238,
         238,
-        238,
         239,
         239,
         239,
@@ -519,10 +519,11 @@
         239,
         241,
         241,
-        241
+        241,
+        242
       ],
       "kind": "list",
-      "lastCount": 241,
+      "lastCount": 242,
       "lastError": null,
       "lastHealthy": true
     },
@@ -568,10 +569,10 @@
         140,
         140,
         140,
-        140,
         141,
         142,
         142,
+        143,
         143,
         143,
         143,
@@ -584,7 +585,6 @@
     },
     "awesomejev.com": {
       "counts": [
-        1599,
         1604,
         1608,
         1612,
@@ -613,10 +613,11 @@
         1682,
         1681,
         1684,
-        1685
+        1685,
+        1692
       ],
       "kind": "site",
-      "lastCount": 1685,
+      "lastCount": 1692,
       "lastError": null,
       "lastHealthy": true
     },
@@ -649,7 +650,7 @@
         288,
         288,
         288,
-        288,
+        290,
         290,
         290
       ],
@@ -730,7 +731,6 @@
         159,
         159,
         159,
-        159,
         163,
         163,
         163,
@@ -749,10 +749,11 @@
         168,
         169,
         169,
-        169
+        169,
+        171
       ],
       "kind": "list",
-      "lastCount": 169,
+      "lastCount": 171,
       "lastError": null,
       "lastHealthy": true
     },
@@ -841,7 +842,6 @@
         870,
         870,
         870,
-        870,
         871,
         871,
         871,
@@ -859,6 +859,7 @@
         871,
         871,
         871,
+        872,
         872,
         872,
         872,
@@ -900,7 +901,7 @@
         1079,
         1079,
         1079,
-        1079,
+        1082,
         1082
       ],
       "kind": "list",
@@ -957,7 +958,6 @@
     },
     "yibie/awesome-jev": {
       "counts": [
-        567,
         571,
         574,
         578,
@@ -979,6 +979,7 @@
         599,
         599,
         599,
+        603,
         603,
         603,
         603,

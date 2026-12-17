@@ -1479,6 +1479,11 @@
     "model": "jev",
     "noul": 0.91
   },
+  "github:Argo-RUA/RUA-JEV": {
+    "judgedAt": "2026-12-17",
+    "model": "jev",
+    "noul": 0.22
+  },
   "github:ArielBubis/Jevflix": {
     "judgedAt": "2026-09-22",
     "model": "jev",
@@ -3588,6 +3593,11 @@
     "judgedAt": "2026-11-24",
     "model": "jev",
     "noul": 0.78
+  },
+  "github:EventumAI/jevoodle": {
+    "judgedAt": "2026-12-17",
+    "model": "jev",
+    "noul": 0.88
   },
   "github:EverAdapt/auradash-bi": {
     "judgedAt": "2026-09-24",
@@ -8559,6 +8569,11 @@
     "model": "jev",
     "noul": 0.94
   },
+  "github:Ross249/pivoi": {
+    "judgedAt": "2026-12-17",
+    "model": "jev",
+    "noul": 0.21
+  },
   "github:RostyslavDanyliv/jev-playground": {
     "judgedAt": "2026-09-21",
     "model": "jev",
@@ -9979,6 +9994,11 @@
     "model": "jev",
     "noul": 0.63
   },
+  "github:TomatenMarc/Sycophancy-System-One-Models": {
+    "judgedAt": "2026-12-17",
+    "model": "jev",
+    "noul": 0.71
+  },
   "github:Tomatio13/typesafe-usage": {
     "judgedAt": "2026-09-24",
     "model": "jev",
@@ -10808,6 +10828,11 @@
     "judgedAt": "2026-09-23",
     "model": "jev",
     "noul": 0.79
+  },
+  "github:Yoshie2m/morphjev": {
+    "judgedAt": "2026-12-17",
+    "model": "jev",
+    "noul": 0.86
   },
   "github:YoussefBastawisy/build-your-own-jev": {
     "judgedAt": "2026-11-15",
@@ -14959,6 +14984,11 @@
     "model": "jev",
     "noul": 0.93
   },
+  "github:ccastilhos/promptpacer": {
+    "judgedAt": "2026-12-17",
+    "model": "jev",
+    "noul": 0.04
+  },
   "github:ccdepsilon/jev-browser-memory-assistant": {
     "judgedAt": "2026-09-27",
     "model": "jev",
@@ -15423,6 +15453,11 @@
     "judgedAt": "2026-10-01",
     "model": "jev",
     "noul": 0.89
+  },
+  "github:civilnetwork-dev/MagniJev-wasm": {
+    "judgedAt": "2026-12-17",
+    "model": "jev",
+    "noul": 0.67
   },
   "github:ckaraca/awesome-jev": {
     "judgedAt": "2026-09-20",
@@ -17408,6 +17443,11 @@
     "judgedAt": "2026-10-20",
     "model": "jev",
     "noul": 0.6
+  },
+  "github:dmlab-work/module-typesafe-core": {
+    "judgedAt": "2026-12-17",
+    "model": "jev",
+    "noul": 0.89
   },
   "github:dmsdl950823/demo-should-i-buy": {
     "judgedAt": "2026-09-22",
@@ -23229,6 +23269,26 @@
     "model": "jev",
     "noul": 0.06
   },
+  "github:jevgineer/jevhooks": {
+    "judgedAt": "2026-12-17",
+    "model": "jev",
+    "noul": 0.87
+  },
+  "github:jevgineer/jevsnes": {
+    "judgedAt": "2026-12-17",
+    "model": "jev",
+    "noul": 0.93
+  },
+  "github:jevgineer/jevstrudel": {
+    "judgedAt": "2026-12-17",
+    "model": "jev",
+    "noul": 0.56
+  },
+  "github:jevgineer/postjevsql": {
+    "judgedAt": "2026-12-17",
+    "model": "jev",
+    "noul": 0.94
+  },
   "github:jevkit/jev-java": {
     "judgedAt": "2026-10-11",
     "model": "jev",
@@ -25884,6 +25944,11 @@
     "model": "jev",
     "noul": 0.86
   },
+  "github:liukaiyang11/JEV_fengliu": {
+    "judgedAt": "2026-12-17",
+    "model": "jev",
+    "noul": 0.27
+  },
   "github:liushiliushi/JevTuner": {
     "judgedAt": "2026-09-21",
     "model": "jev",
@@ -27263,6 +27328,11 @@
     "judgedAt": "2026-09-29",
     "model": "jev",
     "noul": 0.87
+  },
+  "github:mgd34msu/meddpicc-wingman": {
+    "judgedAt": "2026-12-17",
+    "model": "jev",
+    "noul": 0.93
   },
   "github:mgtf/atoma": {
     "judgedAt": "2026-10-03",
@@ -30384,6 +30454,11 @@
     "model": "jev",
     "noul": 0.9
   },
+  "github:primorLee/JEV-WAM": {
+    "judgedAt": "2026-12-17",
+    "model": "jev",
+    "noul": 0.24
+  },
   "github:princekhan6496/generative-vs-decision-native": {
     "judgedAt": "2026-10-04",
     "model": "jev",
@@ -30653,6 +30728,11 @@
     "judgedAt": "2026-09-29",
     "model": "jev",
     "noul": 0.83
+  },
+  "github:qualixar/decision-layer": {
+    "judgedAt": "2026-12-17",
+    "model": "jev",
+    "noul": 0.9
   },
   "github:qualixar/jev-decision-layer": {
     "judgedAt": "2026-09-27",
@@ -32198,6 +32278,11 @@
     "judgedAt": "2026-09-26",
     "model": "jev",
     "noul": 0.68
+  },
+  "github:samsonliu11/Jev-BAH": {
+    "judgedAt": "2026-12-17",
+    "model": "jev",
+    "noul": 0.43
   },
   "github:samtay32/jev-system-architect": {
     "judgedAt": "2026-09-20",
@@ -37443,6 +37528,11 @@
     "judgedAt": "2026-10-12",
     "model": "jev",
     "noul": 0.85
+  },
+  "github:yldm-ai/loom": {
+    "judgedAt": "2026-12-17",
+    "model": "jev",
+    "noul": 0.72
   },
   "github:yldm-tech/loom": {
     "judgedAt": "2026-09-20",
