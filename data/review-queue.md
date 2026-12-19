@@ -3,7 +3,7 @@
 Candidates that scored above the noise floor but below the auto-include threshold.
 Settle one by adding its id to `approve` or `reject` in `data/manual.json`.
 
-Generated 2026-12-18 - 858 waiting, showing the top 200.
+Generated 2026-12-19 - 858 waiting, showing the top 200.
 
 - **[Atulmishra22/jev-lite](https://github.com/Atulmishra22/jev-lite)** - score 17.8 · 0 stars
   - Production-grade System One decision engine inspired by TypeSafe AI. Evaluates state and typed questions in a single forward pass with zero generation latency.
@@ -248,6 +248,9 @@ Generated 2026-12-18 - 858 waiting, showing the top 200.
 - **[Ajasra/jev-hooks](https://github.com/Ajasra/jev-hooks)** - score 13.9 · 0 stars
   - _no description_
   - `github:Ajasra/jev-hooks` · typesafe-domain(readme):+4.2, typesafe-name(readme):+3.5, jev-product(readme):+1.4, jev-token:+4.1, calibrated(readme):+1, non-autoregressive(readme):+0.7, no-description:-1
+- **[ashp15205/jev-laya-system-1](https://github.com/ashp15205/jev-laya-system-1)** - score 13.9 · 0 stars
+  - jev-laya-system-1: Security & calibration middleware for System 1 AI models like jev & laya
+  - `github:ashp15205/jev-laya-system-1` · system-one(readme):+1.8, jev-product:+4, jev-token:+8.1
 - **[beingcognitive/jev-songwriter](https://github.com/beingcognitive/jev-songwriter)** - score 13.9 · 1 stars
   - A decision model that cannot write a single note writes songs. Code computes, Jev judges, and every call is replayable.
   - `github:beingcognitive/jev-songwriter` · typesafe-name(readme):+1.8, jev-product:+4, jev-token:+8.1
@@ -602,6 +605,3 @@ Generated 2026-12-18 - 858 waiting, showing the top 200.
 - **[wdlctc/jev-recommend](https://github.com/wdlctc/jev-recommend)** - score 11.2 · 2 stars
   - Jev-style typed decision models as recommenders: pointwise vs isolated-mask vs listwise LLM scoring on MovieLens, with calibration, latency and cold-item transfer results
   - `github:wdlctc/jev-recommend` · jev-token:+6.1, calibrated(readme):+1, typed-decision:+4.1
-- **[anthony-maio/hn-oracle](https://github.com/anthony-maio/hn-oracle)** - score 11.1 · 0 stars
-  - Can a typed decision model find every prediction ever made on Hacker News, with calibrated probabilities, for under $3,000? A pre-registered pilot with Jev.
-  - `github:anthony-maio/hn-oracle` · jev-token:+4, calibrated:+4.1, typed-decision:+3
