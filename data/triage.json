@@ -1969,6 +1969,11 @@
     "model": "jev",
     "noul": 0.37
   },
+  "github:BillJr99/pi-openai-compat": {
+    "judgedAt": "2026-12-20",
+    "model": "jev",
+    "noul": 0.03
+  },
   "github:BillNDD/jev-bug-hunter": {
     "judgedAt": "2026-12-16",
     "model": "jev",
@@ -11929,6 +11934,11 @@
     "model": "jev",
     "noul": 0.29
   },
+  "github:aibengineering/minecraft-jev-distillation": {
+    "judgedAt": "2026-12-20",
+    "model": "jev",
+    "noul": 0.7
+  },
   "github:aidenc-git/jev-ticketing-demo": {
     "judgedAt": "2026-10-13",
     "model": "jev",
@@ -15983,6 +15993,11 @@
     "judgedAt": "2026-10-12",
     "model": "jev",
     "noul": 0.89
+  },
+  "github:copyleftdev/gavel": {
+    "judgedAt": "2026-12-20",
+    "model": "jev",
+    "noul": 0.8
   },
   "github:copyleftdev/jev-labs": {
     "judgedAt": "2026-09-20",
@@ -34613,6 +34628,11 @@
     "judgedAt": "2026-09-20",
     "model": "jev",
     "noul": 0.86
+  },
+  "github:tacticodotai/Jevbridge": {
+    "judgedAt": "2026-12-20",
+    "model": "jev",
+    "noul": 0.87
   },
   "github:taifoon-io/jev": {
     "judgedAt": "2026-09-29",

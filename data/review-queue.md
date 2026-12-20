@@ -3,7 +3,7 @@
 Candidates that scored above the noise floor but below the auto-include threshold.
 Settle one by adding its id to `approve` or `reject` in `data/manual.json`.
 
-Generated 2026-12-19 - 858 waiting, showing the top 200.
+Generated 2026-12-20 - 859 waiting, showing the top 200.
 
 - **[Atulmishra22/jev-lite](https://github.com/Atulmishra22/jev-lite)** - score 17.8 · 0 stars
   - Production-grade System One decision engine inspired by TypeSafe AI. Evaluates state and typed questions in a single forward pass with zero generation latency.
@@ -548,6 +548,9 @@ Generated 2026-12-19 - 858 waiting, showing the top 200.
 - **[William-Hill/jev-workshop](https://github.com/William-Hill/jev-workshop)** - score 11.7 · 0 stars
   - RenderMaze + Jev workshop: System 1/System 2 demos, benchmarks, and the Jev Workshop deck
   - `github:William-Hill/jev-workshop` · typesafe-name(readme):+1.8, system-one(readme):+1.8, jev-token:+8.1
+- **[aibengineering/minecraft-jev-distillation](https://github.com/aibengineering/minecraft-jev-distillation)** - score 11.6 · 2 stars
+  - Distilling Jev's Minecraft combat decisions into a local LightGBM policy, with an interactive demo and model analysis.
+  - `github:aibengineering/minecraft-jev-distillation` · typesafe-domain(readme):+2.1, jev-product(readme):+1.4, jev-token:+8.1
 - **[mariusandra/jev.st](https://github.com/mariusandra/jev.st)** - score 11.6 · 0 stars
   - jeb street: a static playground for Jev-style typed-decision models (jeb.st)
   - `github:mariusandra/jev.st` · jev-product(readme):+1.4, jev-token:+8.1, typed-decision(readme):+2.1
@@ -602,6 +605,3 @@ Generated 2026-12-19 - 858 waiting, showing the top 200.
 - **[samuelyossef/jev-openfast](https://github.com/samuelyossef/jev-openfast)** - score 11.2 · 1 stars
   - JEV OpenFast Browser — chat browser agent with live preview and manual control
   - `github:samuelyossef/jev-openfast` · typesafe-domain(readme):+2.1, jev-token:+8.1, typed-decision(readme):+1
-- **[wdlctc/jev-recommend](https://github.com/wdlctc/jev-recommend)** - score 11.2 · 2 stars
-  - Jev-style typed decision models as recommenders: pointwise vs isolated-mask vs listwise LLM scoring on MovieLens, with calibration, latency and cold-item transfer results
-  - `github:wdlctc/jev-recommend` · jev-token:+6.1, calibrated(readme):+1, typed-decision:+4.1
