@@ -11849,6 +11849,11 @@
     "model": "jev",
     "noul": 0.65
   },
+  "github:agentex-ai/SonicDecision": {
+    "judgedAt": "2026-12-21",
+    "model": "jev",
+    "noul": 0.46
+  },
   "github:agentscope-ai/HarnessJevBench": {
     "judgedAt": "2026-11-02",
     "model": "jev",
@@ -13063,6 +13068,11 @@
     "judgedAt": "2026-10-11",
     "model": "jev",
     "noul": 0.92
+  },
+  "github:aoprisan/zig-jev": {
+    "judgedAt": "2026-12-21",
+    "model": "jev",
+    "noul": 0.93
   },
   "github:aovestdipaperino/laya-rust": {
     "judgedAt": "2026-09-21",
@@ -21934,6 +21944,11 @@
     "model": "jev",
     "noul": 0.89
   },
+  "github:huntersenseirope/ofgkhx": {
+    "judgedAt": "2026-12-21",
+    "model": "jev",
+    "noul": 0.79
+  },
   "github:huntersxy/astrbot_plugin_oven_multi": {
     "judgedAt": "2026-11-05",
     "model": "jev",
@@ -25853,6 +25868,11 @@
     "judgedAt": "2026-09-25",
     "model": "jev",
     "noul": 0.85
+  },
+  "github:leylamehtiyeva/booking-ai-router-benchmark": {
+    "judgedAt": "2026-12-21",
+    "model": "jev",
+    "noul": 0.87
   },
   "github:lezgoverci/jev-docs": {
     "judgedAt": "2026-10-12",
@@ -31869,6 +31889,11 @@
     "model": "jev",
     "noul": 0.88
   },
+  "github:romannekrasovaillm/axiom": {
+    "judgedAt": "2026-12-21",
+    "model": "jev",
+    "noul": 0.52
+  },
   "github:romeromarcelo/jev-retrieval": {
     "judgedAt": "2026-09-25",
     "model": "jev",
@@ -32603,6 +32628,11 @@
     "judgedAt": "2026-09-20",
     "model": "jev",
     "noul": 0.91
+  },
+  "github:sawa25/jev-core": {
+    "judgedAt": "2026-12-21",
+    "model": "jev",
+    "noul": 0.95
   },
   "github:sawzhang/jev-demo": {
     "judgedAt": "2026-09-20",
@@ -33823,6 +33853,11 @@
     "judgedAt": "2026-10-01",
     "model": "jev",
     "noul": 0.13
+  },
+  "github:speedalchemistremain/syhxpt": {
+    "judgedAt": "2026-12-21",
+    "model": "jev",
+    "noul": 0.54
   },
   "github:sperictao/dsh-auto-review-jev": {
     "judgedAt": "2026-10-11",
