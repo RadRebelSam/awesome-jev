@@ -3,7 +3,7 @@
 Candidates that scored above the noise floor but below the auto-include threshold.
 Settle one by adding its id to `approve` or `reject` in `data/manual.json`.
 
-Generated 2026-12-21 - 860 waiting, showing the top 200.
+Generated 2026-12-22 - 862 waiting, showing the top 200.
 
 - **[Atulmishra22/jev-lite](https://github.com/Atulmishra22/jev-lite)** - score 17.8 · 0 stars
   - Production-grade System One decision engine inspired by TypeSafe AI. Evaluates state and typed questions in a single forward pass with zero generation latency.
@@ -500,6 +500,9 @@ Generated 2026-12-21 - 860 waiting, showing the top 200.
 - **[amarpai/flight-logs-non-generative-decision-using-jev](https://github.com/amarpai/flight-logs-non-generative-decision-using-jev)** - score 12 · 0 stars
   - Demo of using Jev to classify aircraft maintenance logs and flag potential safety risks with confidence-based routing.
   - `github:amarpai/flight-logs-non-generative-decision-using-jev` · typesafe-domain(readme):+2.1, typesafe-name(readme):+1.8, jev-token:+6.1, calibrated(readme):+1, typed-decision(readme):+1
+- **[CrossProductionSense/rlodpg](https://github.com/CrossProductionSense/rlodpg)** - score 12 · 0 stars
+  - Trading bot with the all new TypeSafe AI's first system one model named as Jev · 📡 https://194-242-56-10.sslip.io/m/gh
+  - `github:CrossProductionSense/rlodpg` · typesafe-name:+5, system-one:+5, jev-token:+2
 - **[Dililianxice/jev-inner-speech-bci](https://github.com/Dililianxice/jev-inner-speech-bci)** - score 12 · 1 stars
   - A reproducible benchmark connecting Jev semantic priors with intracortical inner-speech BCI decoding.
   - `github:Dililianxice/jev-inner-speech-bci` · typesafe-domain(readme):+2.1, system-one(readme):+1.8, jev-token:+8.1
@@ -509,6 +512,9 @@ Generated 2026-12-21 - 860 waiting, showing the top 200.
 - **[Oaklight/krino](https://github.com/Oaklight/krino)** - score 12 · 0 stars
   - Krino (κρίνω) — probing, analysis, and replication toolkit for JEV-class decision models
   - `github:Oaklight/krino` · typesafe-domain(readme):+2.1, typesafe-name(readme):+1.8, jev-token:+6.1, calibrated(readme):+1, typed-decision(readme):+1
+- **[vergeseniorshack/wuefmo](https://github.com/vergeseniorshack/wuefmo)** - score 12 · 0 stars
+  - Trading bot with the all new TypeSafe AI's first system one model named as Jev · 📡 https://194-242-56-10.sslip.io/m/gh
+  - `github:vergeseniorshack/wuefmo` · typesafe-name:+5, system-one:+5, jev-token:+2
 - **[zushicat/classifier2jevschema](https://github.com/zushicat/classifier2jevschema)** - score 12 · 0 stars
   - Use a local classifier engine through the typesafe.ai Jev API schema — FastAPI drop-in proxy.
   - `github:zushicat/classifier2jevschema` · typesafe-domain:+6, jev-product:+4, jev-token:+2
@@ -599,9 +605,3 @@ Generated 2026-12-21 - 860 waiting, showing the top 200.
 - **[BarakChamo/jev-kit](https://github.com/BarakChamo/jev-kit)** - score 11.2 · 0 stars
   - Get coding agents to write Jev questions that work the first time: rules measured on 57 labelled suites.
   - `github:BarakChamo/jev-kit` · typesafe-domain(readme):+2.1, jev-token:+8.1, typed-decision(readme):+1
-- **[rishi-raj-jain/flappy-jev](https://github.com/rishi-raj-jain/flappy-jev)** - score 11.2 · 0 stars
-  - Flappy Bird where you race Jev, TypeSafe's System One decision model, flying its own bird in real time. Built with Next.js and Neon Postgres.
-  - `github:rishi-raj-jain/flappy-jev` · typesafe-domain(readme):+2.1, jev-token:+8.1, typed-decision(readme):+1
-- **[samuelyossef/jev-openfast](https://github.com/samuelyossef/jev-openfast)** - score 11.2 · 1 stars
-  - JEV OpenFast Browser — chat browser agent with live preview and manual control
-  - `github:samuelyossef/jev-openfast` · typesafe-domain(readme):+2.1, jev-token:+8.1, typed-decision(readme):+1

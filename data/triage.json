@@ -2789,6 +2789,11 @@
     "model": "jev",
     "noul": 0.13
   },
+  "github:CrossProductionSense/rlodpg": {
+    "judgedAt": "2026-12-22",
+    "model": "jev",
+    "noul": 0.66
+  },
   "github:CrowBe/weave": {
     "judgedAt": "2026-11-01",
     "model": "jev",
@@ -9478,6 +9483,11 @@
     "judgedAt": "2026-10-05",
     "model": "jev",
     "noul": 0.62
+  },
+  "github:StressTestor/pr-prism": {
+    "judgedAt": "2026-12-22",
+    "model": "jev",
+    "noul": 0.04
   },
   "github:Studio1-OSS/OpenCrewBot": {
     "judgedAt": "2026-11-17",
@@ -25334,6 +25344,11 @@
     "model": "jev",
     "noul": 0.53
   },
+  "github:kshivashankarin/system-one-model-jev": {
+    "judgedAt": "2026-12-22",
+    "model": "jev",
+    "noul": 0.77
+  },
   "github:kt3k/jevchat": {
     "judgedAt": "2026-11-01",
     "model": "jev",
@@ -36248,6 +36263,11 @@
     "judgedAt": "2026-09-24",
     "model": "jev",
     "noul": 0.9
+  },
+  "github:vergeseniorshack/wuefmo": {
+    "judgedAt": "2026-12-22",
+    "model": "jev",
+    "noul": 0.63
   },
   "github:veronalabs/jev-guard": {
     "judgedAt": "2026-09-25",
