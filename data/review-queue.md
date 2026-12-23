@@ -3,7 +3,7 @@
 Candidates that scored above the noise floor but below the auto-include threshold.
 Settle one by adding its id to `approve` or `reject` in `data/manual.json`.
 
-Generated 2026-12-22 - 862 waiting, showing the top 200.
+Generated 2026-12-23 - 864 waiting, showing the top 200.
 
 - **[Atulmishra22/jev-lite](https://github.com/Atulmishra22/jev-lite)** - score 17.8 · 0 stars
   - Production-grade System One decision engine inspired by TypeSafe AI. Evaluates state and typed questions in a single forward pass with zero generation latency.
@@ -236,6 +236,9 @@ Generated 2026-12-22 - 862 waiting, showing the top 200.
 - **[bioarchitectonic/gsd-jev-demo](https://github.com/bioarchitectonic/gsd-jev-demo)** - score 14.1 · 0 stars
   - Jev recognizes glycogen storage disease patterns in synthetic USMLE-style vignettes: one Choice question, full option distributions, 14 preserved runs.
   - `github:bioarchitectonic/gsd-jev-demo` · typesafe-domain:+6, jev-token:+8.1
+- **[CrossProductionSense/rlodpg](https://github.com/CrossProductionSense/rlodpg)** - score 14.1 · 0 stars
+  - Trading bot with the all new TypeSafe AI's first system one model named as Jev · 📡 https://194-242-56-10.sslip.io/m/gh
+  - `github:CrossProductionSense/rlodpg` · typesafe-name:+5, system-one:+5, jev-token:+4.1
 - **[nwadmark/jev-decision-lab](https://github.com/nwadmark/jev-decision-lab)** - score 14.1 · 0 stars
   - A workbench for designing typed decisions to test in the TypeSafe Jev Playground
   - `github:nwadmark/jev-decision-lab` · typesafe-domain(readme):+2.1, typesafe-name(readme):+1.8, jev-token:+6.1, typed-decision:+4.1
@@ -500,9 +503,6 @@ Generated 2026-12-22 - 862 waiting, showing the top 200.
 - **[amarpai/flight-logs-non-generative-decision-using-jev](https://github.com/amarpai/flight-logs-non-generative-decision-using-jev)** - score 12 · 0 stars
   - Demo of using Jev to classify aircraft maintenance logs and flag potential safety risks with confidence-based routing.
   - `github:amarpai/flight-logs-non-generative-decision-using-jev` · typesafe-domain(readme):+2.1, typesafe-name(readme):+1.8, jev-token:+6.1, calibrated(readme):+1, typed-decision(readme):+1
-- **[CrossProductionSense/rlodpg](https://github.com/CrossProductionSense/rlodpg)** - score 12 · 0 stars
-  - Trading bot with the all new TypeSafe AI's first system one model named as Jev · 📡 https://194-242-56-10.sslip.io/m/gh
-  - `github:CrossProductionSense/rlodpg` · typesafe-name:+5, system-one:+5, jev-token:+2
 - **[Dililianxice/jev-inner-speech-bci](https://github.com/Dililianxice/jev-inner-speech-bci)** - score 12 · 1 stars
   - A reproducible benchmark connecting Jev semantic priors with intracortical inner-speech BCI decoding.
   - `github:Dililianxice/jev-inner-speech-bci` · typesafe-domain(readme):+2.1, system-one(readme):+1.8, jev-token:+8.1

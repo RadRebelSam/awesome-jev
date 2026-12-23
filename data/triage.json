@@ -329,6 +329,11 @@
     "model": "jev",
     "noul": 0.89
   },
+  "github:49-Agents/browser-use-permission-layer": {
+    "judgedAt": "2026-12-23",
+    "model": "jev",
+    "noul": 0.07
+  },
   "github:49Agents/browser-use-permission-layer": {
     "judgedAt": "2026-12-07",
     "model": "jev",
@@ -7644,6 +7649,11 @@
     "model": "jev",
     "noul": 0.16
   },
+  "github:Paktion/typesafejev": {
+    "judgedAt": "2026-12-23",
+    "model": "jev",
+    "noul": 0.93
+  },
   "github:Palmkonde/comments-categorize": {
     "judgedAt": "2026-11-12",
     "model": "jev",
@@ -8638,6 +8648,11 @@
     "judgedAt": "2026-09-20",
     "model": "jev",
     "noul": 0.93
+  },
+  "github:RueClaw/public-data": {
+    "judgedAt": "2026-12-23",
+    "model": "jev",
+    "noul": 0.09
   },
   "github:Ruivalim/exu-base": {
     "judgedAt": "2026-09-20",
@@ -10069,6 +10084,11 @@
     "model": "jev",
     "noul": 0.76
   },
+  "github:TongLi0406/Jev": {
+    "judgedAt": "2026-12-23",
+    "model": "jev",
+    "noul": 0.79
+  },
   "github:Tongyun1/Jev-in-the-Loop": {
     "judgedAt": "2026-09-22",
     "model": "jev",
@@ -10443,6 +10463,11 @@
     "judgedAt": "2026-10-12",
     "model": "jev",
     "noul": 0.83
+  },
+  "github:VideoAIGuard/plugin": {
+    "judgedAt": "2026-12-23",
+    "model": "jev",
+    "noul": 0.06
   },
   "github:Viguru24/YouTube": {
     "judgedAt": "2026-09-22",
@@ -15108,6 +15133,11 @@
     "judgedAt": "2026-09-22",
     "model": "jev",
     "noul": 0.78
+  },
+  "github:cedricbouffard/rjev": {
+    "judgedAt": "2026-12-23",
+    "model": "jev",
+    "noul": 0.91
   },
   "github:celolopes/jev-dev-harness": {
     "judgedAt": "2026-09-21",
@@ -22704,6 +22734,11 @@
     "model": "jev",
     "noul": 0.92
   },
+  "github:itsmartinwho/apartment-hunter": {
+    "judgedAt": "2026-12-23",
+    "model": "jev",
+    "noul": 0.75
+  },
   "github:itsmeyaw/n8n-nodes-typesafe": {
     "judgedAt": "2026-10-13",
     "model": "jev",
@@ -26034,6 +26069,11 @@
     "model": "jev",
     "noul": 0.82
   },
+  "github:listen-fire/jev": {
+    "judgedAt": "2026-12-23",
+    "model": "jev",
+    "noul": 0.76
+  },
   "github:litshing/jevcore": {
     "judgedAt": "2026-09-21",
     "model": "jev",
@@ -26418,6 +26458,11 @@
     "judgedAt": "2026-10-21",
     "model": "jev",
     "noul": 0.04
+  },
+  "github:luizpersechini/receipt-tracker": {
+    "judgedAt": "2026-12-23",
+    "model": "jev",
+    "noul": 0.35
   },
   "github:luizribeiro/jevrs": {
     "judgedAt": "2026-09-20",
@@ -32354,6 +32399,11 @@
     "model": "jev",
     "noul": 0.68
   },
+  "github:salesgear-io/sales-pipeline-revival-jev": {
+    "judgedAt": "2026-12-23",
+    "model": "jev",
+    "noul": 0.68
+  },
   "github:salik702/JEV-Demo": {
     "judgedAt": "2026-09-27",
     "model": "jev",
@@ -32898,6 +32948,11 @@
     "judgedAt": "2026-11-18",
     "model": "jev",
     "noul": 0.94
+  },
+  "github:senko/classification-demo": {
+    "judgedAt": "2026-12-23",
+    "model": "jev",
+    "noul": 0.64
   },
   "github:senna-lang/bonsai-4b-system-one": {
     "judgedAt": "2026-10-06",
@@ -34604,6 +34659,11 @@
     "model": "jev",
     "noul": 0.04
   },
+  "github:syntaxerror64/hermes-jev-panel": {
+    "judgedAt": "2026-12-23",
+    "model": "jev",
+    "noul": 0.67
+  },
   "github:syntaxerror64/open-jev": {
     "judgedAt": "2026-09-26",
     "model": "jev",
@@ -34753,6 +34813,16 @@
     "judgedAt": "2026-09-23",
     "model": "jev",
     "noul": 0.88
+  },
+  "github:taman-spirit/guardrail-rag-jev": {
+    "judgedAt": "2026-12-23",
+    "model": "jev",
+    "noul": 0.81
+  },
+  "github:taman-spirit/product-skill-jev": {
+    "judgedAt": "2026-12-23",
+    "model": "jev",
+    "noul": 0.69
   },
   "github:tamaratran/fast-jev-compaction": {
     "judgedAt": "2026-09-20",
@@ -37588,6 +37658,11 @@
     "judgedAt": "2026-09-26",
     "model": "jev",
     "noul": 0.05
+  },
+  "github:yanqiangmiffy/awesome-decision-models": {
+    "judgedAt": "2026-12-23",
+    "model": "jev",
+    "noul": 0.12
   },
   "github:yaredtekile/jev-2048": {
     "judgedAt": "2026-11-03",
