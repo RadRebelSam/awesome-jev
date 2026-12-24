@@ -7,7 +7,7 @@
 //
 // This version checks explicitly, records what it checked and when, and refuses
 // to answer at all when the evidence is bad.
-import { extractRepos, fetchText } from './lib/web.js';
+import { fetchSourceRepos } from './lib/web.js';
 import { readJson, writeJson, loadRegistry, saveRegistry } from './lib/store.js';
 import { log, today } from './lib/util.js';
 
@@ -27,8 +27,7 @@ const history = readJson('data/coverage.json', { runs: [], sources: {} });
 // crawler already tracks. Those are the lists a reader would actually compare
 // against, and their readmes are free to fetch.
 const webSources = (config.search?.webSources ?? []).map((s) => ({
-  name: s.name,
-  url: s.url,
+  ...s,
   kind: 'site',
 }));
 
@@ -52,8 +51,7 @@ log(`checking ${sources.length} sources: ${sources.map((s) => s.name).join(', ')
 const results = [];
 for (const source of sources) {
   try {
-    const text = await fetchText(source.url, source.name);
-    const names = extractRepos(text);
+    const names = await fetchSourceRepos(source);
     const previous = history.sources[source.name]?.counts ?? [];
     const median = previous.length
       ? [...previous].sort((a, b) => a - b)[Math.floor(previous.length / 2)]
