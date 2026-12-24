@@ -37,7 +37,8 @@
       },
       {
         "name": "jevmade.com",
-        "url": "https://jevmade.com/data/entries.json"
+        "url": "https://jevmade.com/wp-json/wp/v2/jevmade_experiment",
+        "format": "jevmade-wordpress"
       }
     ]
   },
